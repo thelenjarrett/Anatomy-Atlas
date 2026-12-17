@@ -8,10 +8,7 @@
   </head>
   <body>
     <main>
-      <h1>Anatomy Atlas</h1>
-      <div id = "buttons" class = "directory">
-        <button onclick = "showSection('home')">Home</button>
-      </div>
+      <h1><button class = "title-button" onclick = "showSection('home')" title = "Back to home">Anatomy Atlas</button></h1>
 
       <div id="musclegroups" class = "dropdown" >
         <button class="dropbtn" onclick="toggleMenu(this)">Muscle Groups</button>
@@ -121,6 +118,57 @@
               <input id="chat-panel-input" type="text" placeholder="Ask a Question">
               <button id="chat-submit">Enter</button>
           </div>
+      </div>
+
+      <!-- Glossary button (bottom-left corner, opposite the AI button). -->
+      <div class = "glossary" tabindex = "0">
+        <button class = "glossary-button" aria-label = "Show glossary of terms">Terms</button>
+        <div class = "glossary-panel">
+          <h4>Common Terms</h4>
+          <dl>
+            <dt>Anterior</dt><dd>Toward the front of the body</dd>
+            <dt>Posterior</dt><dd>Toward the back of the body</dd>
+            <dt>Superior</dt><dd>Above, or toward the head</dd>
+            <dt>Inferior</dt><dd>Below, or toward the feet</dd>
+            <dt>Medial</dt><dd>Toward the middle line of the body</dd>
+            <dt>Lateral</dt><dd>Away from the middle line, toward the side</dd>
+            <dt>Proximal</dt><dd>Closer to where a limb attaches to the body</dd>
+            <dt>Distal</dt><dd>Farther from where a limb attaches to the body (toward the fingers or toes)</dd>
+            <dt>Superficial</dt><dd>Close to the skin</dd>
+            <dt>Intrinsic</dt><dd>Further under the skin, beneath other muscles</dd>
+            <dt>Ipsilateral</dt><dd>On the same side of the body</dd>
+            <dt>Contralateral</dt><dd>On the opposite side of the body</dd>
+            <dt>Sagittal plane</dt><dd>Imaginary plane splitting the body into left and right halves</dd>
+            <dt>Frontal (coronal) plane</dt><dd>Imaginary plane splitting the body into front and back halves</dd>
+            <dt>Transverse plane</dt><dd>Imaginary plane splitting the body into top and bottom halves</dd>
+            <dt>Origin</dt><dd>Where a muscle starts; the end that usually stays still</dd>
+            <dt>Insertion</dt><dd>Where a muscle ends; the part it pulls on to create movement</dd>
+            <dt>Flexion</dt><dd>Bending a joint, making the angle smaller</dd>
+            <dt>Extension</dt><dd>Straightening a joint, making the angle larger</dd>
+            <dt>Abduction</dt><dd>Moving a body part away from the middle of the body</dd>
+            <dt>Adduction</dt><dd>Moving a body part toward the middle of the body</dd>
+            <dt>Pronation</dt><dd>Turning the palm to face down</dd>
+            <dt>Supination</dt><dd>Turning the palm to face up</dd>
+            <dt>Elevation / Depression</dt><dd>Moving a body part up / down</dd>
+            <dt>Protraction</dt><dd>Moving a body part forward</dd>
+            <dt>Retraction</dt><dd>Pulling a body part backward</dd>
+            <dt>Dorsiflexion</dt><dd>Pulling the toes up toward the shin</dd>
+            <dt>Plantar flexion</dt><dd>Pointing the toes down, like standing on tiptoe</dd>
+            <dt>Inversion / Eversion</dt><dd>Turning the sole of the foot inward / outward</dd>
+            <dt>Fascia</dt><dd>Thin sheet of connective tissue wrapping muscles</dd>
+            <dt>Aponeurosis</dt><dd>Flat, sheet-like tendon</dd>
+            <dt>Process</dt><dd>A bump or projection sticking out from a bone</dd>
+            <dt>Tubercle / Tuberosity</dt><dd>A small / larger rough bump on a bone where muscles attach</dd>
+            <dt>Condyle / Epicondyle</dt><dd>Rounded end of a bone at a joint / a bump just above it</dd>
+            <dt>Fossa</dt><dd>A shallow dip or hollow in a bone</dd>
+            <dt>Crest / Line / Ridge</dt><dd>A raised edge along a bone</dd>
+            <dt>Ramus</dt><dd>A branch; the upright part of the jawbone, or a branch of a nerve</dd>
+            <dt>Malleolus</dt><dd>The bony bumps on either side of the ankle</dd>
+            <dt>Avulsion</dt><dd>When a tendon pulls a piece of bone away from where it attaches</dd>
+            <dt>Atrophy</dt><dd>Shrinking or wasting away of a muscle</dd>
+            <dt>Bursitis</dt><dd>Swelling of a small fluid sac that cushions a joint</dd>
+          </dl>
+        </div>
       </div>
 
       <div id = "Head" class = "section">
@@ -372,97 +420,869 @@
       <div id = "Upper Arm" class = "section">
         <h2>Muscles of the Upper Arm</h2>
         <h3>Deltoids</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Clavicle, Acromion, Spine of scapula</P>
+        <P>Insertion: Deltoid tuberosity, Humerus</P>
+        <P>Function: Abduction, flexion, extension, and rotation of the arm</P>
+        <P>Innervation: Axillary nerve (C5-C6)</P>
+        <P>The deltoid is a thick, triangular muscle with three parts, each with their own origin. The clavicular part originates from the lateral third of the clavicle, the acromial part originates from the acromion, and the spinal part originates from the spine of the scapula. The fibers then converge inferiorly and insert onto the deltoid tuberosity on the lateral surface of the humerus. This insertion and fiber angle allow the deltoid to abduct the arm, while the front fibers flex and medially rotate it and the back fibers extend and laterally rotate it. The deltoid forms the rounded contour of the shoulder and covers the shoulder joint and the rotator cuff muscles beneath it.</P>
+        <P>Common injuries can include muscle strain, deltoid contusions from direct trauma, and axillary nerve damage. Dislocations of the shoulder and fractures of the surgical neck of the humerus can injure the axillary nerve, leading to weakness in abduction and a flattened shoulder. Overhead sports and heavy lifting also make the deltoid susceptible to strains.</P>
+
+        <h3>Subscapularis</h3>
+        <P>Origin: Subscapular fossa, Scapula</P>
+        <P>Insertion: Lesser tubercle, Humerus</P>
+        <P>Function: Medial rotation of the arm, stabilize shoulder joint</P>
+        <P>Innervation: Upper and lower subscapular nerves (C5-C7)</P>
+        <P>The subscapularis is a large, triangular muscle that originates from the subscapular fossa on the anterior surface of the scapula. The fibers then run superolaterally, passing in front of the shoulder joint, and insert onto the lesser tubercle of the humerus. This insertion and fiber angle allow the subscapularis to medially rotate the arm. The subscapularis is one of the four rotator cuff muscles and is the largest and strongest of the group, helping to hold the head of the humerus in the glenoid cavity.</P>
+        <P>Common injuries can include tendon tears, tendinopathy, and shoulder instability. Tears of the subscapularis tendon often happen with anterior shoulder dislocations or forceful external rotation. Weakness of the subscapularis can make it difficult to reach behind the back.</P>
+
+        <h3>Supraspinatus</h3>
+        <P>Origin: Supraspinous fossa, Scapula</P>
+        <P>Insertion: Greater tubercle, Humerus</P>
+        <P>Function: Abduction of the arm, stabilize shoulder joint</P>
+        <P>Innervation: Suprascapular nerve (C5-C6)</P>
+        <P>The supraspinatus is a small, thick muscle that originates from the supraspinous fossa of the scapula, above the spine. The fibers then run laterally, passing under the acromion, and insert onto the superior facet of the greater tubercle of the humerus. This insertion and fiber angle allow the supraspinatus to start abduction of the arm before the deltoid takes over. The supraspinatus is one of the four rotator cuff muscles and lies beneath the trapezius.</P>
+        <P>Common injuries can include rotator cuff tears, impingement, and tendinitis. Because its tendon passes through the narrow space under the acromion, the supraspinatus is the most commonly injured rotator cuff muscle. Repetitive overhead activity, like throwing or swimming, and age related wear make it especially susceptible to tears.</P>
+
+        <h3>Teres Major</h3>
+        <P>Origin: Inferior angle, Scapula</P>
+        <P>Insertion: Medial lip of intertubercular sulcus, Humerus</P>
+        <P>Function: Extension, adduction, and medial rotation of the arm</P>
+        <P>Innervation: Lower subscapular nerve (C5-C7)</P>
+        <P>The teres major is a thick, round muscle that originates from the posterior surface of the inferior angle of the scapula. The fibers then run superolaterally and insert onto the medial lip of the intertubercular sulcus of the humerus. This insertion and fiber angle allow the teres major to extend, adduct, and medially rotate the arm. The teres major works closely with the latissimus dorsi, which wraps around it, and is often called the "lat's little helper". It is not considered part of the rotator cuff.</P>
+        <P>Common injuries can include strains and tears from overhead throwing and pulling movements. Isolated injuries of the teres major are rare, but have been seen in baseball pitchers and rock climbers. Tightness can also limit overhead shoulder movement.</P>
+
+        <h3>Teres Minor</h3>
+        <P>Origin: Lateral border, Scapula</P>
+        <P>Insertion: Greater tubercle, Humerus</P>
+        <P>Function: Lateral rotation of the arm, stabilize shoulder joint</P>
+        <P>Innervation: Axillary nerve (C5-C6)</P>
+        <P>The teres minor is a narrow, elongated muscle that originates from the upper two thirds of the lateral border of the scapula. The fibers then run superolaterally and insert onto the inferior facet of the greater tubercle of the humerus. This insertion and fiber angle allow the teres minor to laterally rotate the arm. The teres minor is one of the four rotator cuff muscles and lies just below the infraspinatus, with which it is often blended.</P>
+        <P>Common injuries can include rotator cuff strains and tears, and axillary nerve damage. Repetitive throwing motions can strain the teres minor as it helps slow the arm down. Since it shares its nerve supply with the deltoid, shoulder dislocations can also weaken it.</P>
+
+        <h3>Infraspinatus</h3>
+        <P>Origin: Infraspinous fossa, Scapula</P>
+        <P>Insertion: Greater tubercle, Humerus</P>
+        <P>Function: Lateral rotation of the arm, stabilize shoulder joint</P>
+        <P>Innervation: Suprascapular nerve (C5-C6)</P>
+        <P>The infraspinatus is a thick, triangular muscle that originates from the infraspinous fossa of the scapula, below the spine. The fibers then converge laterally and insert onto the middle facet of the greater tubercle of the humerus. This insertion and fiber angle allow the infraspinatus to laterally rotate the arm. The infraspinatus is one of the four rotator cuff muscles and is the main lateral rotator of the shoulder.</P>
+        <P>Common injuries can include rotator cuff tears, tendinopathy, and suprascapular nerve entrapment. Overhead athletes, like volleyball players and pitchers, can compress the suprascapular nerve causing isolated wasting of the infraspinatus. Trigger points in this muscle commonly cause pain felt deep in the front of the shoulder.</P>
+
+        <h3>Brachialis</h3>
+        <P>Origin: Distal anterior surface, Humerus</P>
+        <P>Insertion: Coronoid process and Tuberosity, Ulna</P>
+        <P>Function: Flexion of the forearm</P>
+        <P>Innervation: Musculocutaneous nerve (C5-C6), Radial nerve (C7)</P>
+        <P>The brachialis is a broad, flat muscle that originates from the distal half of the anterior surface of the humerus. The fibers then run inferiorly, crossing in front of the elbow joint, and insert onto the coronoid process and tuberosity of the ulna. This insertion and fiber angle allow the brachialis to flex the forearm regardless of whether the hand is facing up or down. The brachialis lies under the biceps brachii and is actually the strongest flexor of the elbow.</P>
+        <P>Common injuries can include strains, tendinitis, and myositis ossificans. Climbers and those who do a lot of pulling are prone to strains and tendinitis of the brachialis. Severe trauma or elbow dislocations can cause bone to form inside the muscle, known as myositis ossificans.</P>
+
+        <h3>Coracobrachialis</h3>
+        <P>Origin: Coracoid process, Scapula</P>
+        <P>Insertion: Medial surface of shaft, Humerus</P>
+        <P>Function: Flexion and adduction of the arm</P>
+        <P>Innervation: Musculocutaneous nerve (C5-C7)</P>
+        <P>The coracobrachialis is a long, slender muscle that originates from the tip of the coracoid process of the scapula. The fibers then run inferiorly along the inner arm and insert onto the middle of the medial surface of the humerus. This insertion and fiber angle allow the coracobrachialis to flex and adduct the arm. The coracobrachialis shares its origin with the short head of the biceps brachii and is pierced by the musculocutaneous nerve.</P>
+        <P>Common injuries can include strains and musculocutaneous nerve compression. Repetitive forceful flexion, like in weightlifting, can strain the coracobrachialis. Because the musculocutaneous nerve passes through the muscle, tightness or hypertrophy can compress it causing weakness in elbow flexion and numbness along the forearm.</P>
+
+        <h3>Biceps Brachii</h3>
+        <P>Origin: Coracoid process and Supraglenoid tubercle, Scapula</P>
+        <P>Insertion: Radial tuberosity, Radius, Bicipital aponeurosis</P>
+        <P>Function: Flexion of the forearm, supination of the forearm, flexion of the arm</P>
+        <P>Innervation: Musculocutaneous nerve (C5-C6)</P>
+        <P>The biceps brachii is a large muscle with two heads, each with their own origin. The short head originates from the tip of the coracoid process, while the long head originates from the supraglenoid tubercle of the scapula and runs through the shoulder joint. The two heads then join in the middle of the arm and insert onto the radial tuberosity and through the bicipital aponeurosis into the fascia of the forearm. This insertion and fiber angle allow the biceps to flex the elbow and act as the strongest supinator of the forearm, which is why it works best when the palm is turned upward.</P>
+        <P>Common injuries can include tendon ruptures, tendinitis, and strains. The long head tendon can tear near the shoulder causing a "Popeye" bulge in the arm. The distal tendon can tear at the elbow during heavy lifting. Tendinitis of the long head is common in those who repeat overhead activities.</P>
+
+        <h3>Triceps Brachii</h3>
+        <P>Origin: Infraglenoid tubercle, Scapula, Posterior surface, Humerus</P>
+        <P>Insertion: Olecranon, Ulna</P>
+        <P>Function: Extension of the forearm, extension of the arm</P>
+        <P>Innervation: Radial nerve (C6-C8)</P>
+        <P>The triceps brachii is a large muscle with three heads, each with their own origin. The long head originates from the infraglenoid tubercle of the scapula, the lateral head originates from the posterior surface of the humerus above the radial groove, and the medial head originates from the posterior surface of the humerus below the radial groove. The heads then join to form a common tendon that inserts onto the olecranon of the ulna. This insertion allows the triceps to extend the elbow, while the long head can also extend the arm at the shoulder. The triceps makes up nearly the entire back of the upper arm.</P>
+        <P>Common injuries can include tendinitis, strains, and rare tendon ruptures. Repetitive pushing and throwing can cause tendinitis at the elbow. Falls onto an outstretched hand can rupture the triceps tendon. Fractures of the humerus at the radial groove can damage the radial nerve and weaken the triceps.</P>
+
+        <h3>Anconeus</h3>
+        <P>Origin: Lateral epicondyle, Humerus</P>
+        <P>Insertion: Olecranon, Ulna</P>
+        <P>Function: Extension of the forearm, stabilize elbow joint</P>
+        <P>Innervation: Radial nerve (C7-C8)</P>
+        <P>The anconeus is a small, triangular muscle that originates from the posterior surface of the lateral epicondyle of the humerus. The fibers then run inferomedially and insert onto the lateral surface of the olecranon and upper posterior ulna. This insertion and fiber angle allow the anconeus to assist the triceps with extension of the elbow and to stabilize the joint during movements of the forearm. The anconeus is often blended with the lower edge of the triceps.</P>
+        <P>Common injuries can include strains and compartment syndrome. Overuse from repetitive extension can strain the anconeus and its pain is often confused with tennis elbow. Though rare, the anconeus has its own small compartment and can develop compartment syndrome after trauma.</P>
       </div>
 
       <div id = "Forearm Flexors" class = "section">
         <h2>Flexors of the Forearm</h2>
-        <h3>Medial Pterygoid</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <h3>Flexor Digitorum Profundus</h3>
+        <P>Origin: Ulna, Interosseous membrane</P>
+        <P>Insertion: Distal phalanges of fingers 2-5</P>
+        <P>Function: Flexion of fingers 2-5 and wrist</P>
+        <P>Innervation: Median nerve (C8-T1), Ulnar nerve (C8-T1)</P>
+        <P>The flexor digitorum profundus is a deep, thick muscle that originates from the upper anterior and medial surfaces of the ulna and the interosseous membrane. The fibers then run inferiorly and divide into four tendons that pass through the carpal tunnel and through split tendons of the flexor digitorum superficialis before inserting onto the bases of the distal phalanges of the fingers. This insertion allows the flexor digitorum profundus to bend the tips of the fingers, and is the only muscle that can do so. The lateral half is supplied by the median nerve and the medial half by the ulnar nerve.</P>
+        <P>Common injuries can include tendon avulsion, carpal tunnel syndrome, and lacerations. Jersey finger is an avulsion of the tendon from the distal phalanx, often caused by grabbing an opponent's jersey. Swelling in the carpal tunnel can compress the median nerve along with the tendons.</P>
+
+        <h3>Flexor Pollicis Longus</h3>
+        <P>Origin: Anterior surface, Radius, Interosseous membrane</P>
+        <P>Insertion: Distal phalanx, Thumb</P>
+        <P>Function: Flexion of the thumb</P>
+        <P>Innervation: Anterior interosseous nerve, Median nerve (C7-C8)</P>
+        <P>The flexor pollicis longus is a long, flat muscle that originates from the anterior surface of the radius and the nearby interosseous membrane. The fibers then run inferiorly to form a tendon that passes through the carpal tunnel and inserts onto the base of the distal phalanx of the thumb. This insertion allows the flexor pollicis longus to bend the tip of the thumb, which is important for pinching and gripping. It lies deep in the forearm beside the flexor digitorum profundus.</P>
+        <P>Common injuries can include tendon ruptures, trigger thumb, and nerve damage. Damage to the anterior interosseous nerve can leave a person unable to make an "OK" sign. The tendon can also rupture when rubbing against hardware from wrist fracture repairs.</P>
+
+        <h3>Pronator Quadratus</h3>
+        <P>Origin: Distal anterior surface, Ulna</P>
+        <P>Insertion: Distal anterior surface, Radius</P>
+        <P>Function: Pronation of the forearm</P>
+        <P>Innervation: Anterior interosseous nerve, Median nerve (C7-C8)</P>
+        <P>The pronator quadratus is a flat, square muscle that originates from the distal quarter of the anterior surface of the ulna. The fibers then run laterally across the forearm and insert onto the distal quarter of the anterior surface of the radius. This insertion and fiber angle allow the pronator quadratus to rotate the radius over the ulna, turning the palm downward. It is the deepest muscle on the front of the forearm and the main pronator of the forearm.</P>
+        <P>Common injuries can include trauma from wrist fractures and nerve damage. Distal radius fractures often damage or displace the pronator quadratus. Damage to the anterior interosseous nerve can weaken pronation.</P>
+
+        <h3>Pronator Teres</h3>
+        <P>Origin: Medial epicondyle, Humerus, Coronoid process, Ulna</P>
+        <P>Insertion: Lateral surface, Radius</P>
+        <P>Function: Pronation of the forearm, flexion of the forearm</P>
+        <P>Innervation: Median nerve (C6-C7)</P>
+        <P>The pronator teres is a muscle with two heads, each with their own origin. The humeral head originates from the medial epicondyle of the humerus, while the ulnar head originates from the coronoid process of the ulna. The fibers then run inferolaterally across the forearm and insert onto the middle of the lateral surface of the radius. This insertion and fiber angle allow the pronator teres to turn the palm downward and help flex the elbow. The median nerve passes between its two heads.</P>
+        <P>Common injuries can include pronator syndrome, strains, and golfer's elbow. Pronator syndrome is when the median nerve is compressed between the two heads, causing numbness in the hand. Repetitive gripping and twisting can also strain the pronator teres at the medial epicondyle.</P>
+
+        <h3>Flexor Digitorum Superficialis</h3>
+        <P>Origin: Medial epicondyle, Humerus, Ulna, Radius</P>
+        <P>Insertion: Middle phalanges of fingers 2-5</P>
+        <P>Function: Flexion of fingers 2-5 and wrist</P>
+        <P>Innervation: Median nerve (C7-T1)</P>
+        <P>The flexor digitorum superficialis is a large muscle with two heads, each with their own origin. The humeroulnar head originates from the medial epicondyle of the humerus and the coronoid process of the ulna, while the radial head originates from the upper anterior border of the radius. The fibers then run inferiorly and divide into four tendons that pass through the carpal tunnel and split before inserting onto the sides of the middle phalanges of the fingers. This insertion allows the flexor digitorum superficialis to bend the middle knuckles of the fingers. It lies between the superficial forearm flexors and the flexor digitorum profundus.</P>
+        <P>Common injuries can include tendon lacerations, tenosynovitis, and carpal tunnel syndrome. Cuts across the palm or fingers can sever its tendons. Inflammation of the tendon sheaths from repetitive gripping can lead to trigger finger.</P>
+
+        <h3>Flexor Carpi Ulnaris</h3>
+        <P>Origin: Medial epicondyle, Humerus, Olecranon, Ulna</P>
+        <P>Insertion: Pisiform, Hamate, 5th metacarpal</P>
+        <P>Function: Flexion and adduction of the wrist</P>
+        <P>Innervation: Ulnar nerve (C7-T1)</P>
+        <P>The flexor carpi ulnaris is a muscle with two heads, each with their own origin. The humeral head originates from the medial epicondyle of the humerus, while the ulnar head originates from the olecranon and posterior border of the ulna. The fibers then run inferiorly along the medial side of the forearm and insert onto the pisiform, hook of hamate, and base of the 5th metacarpal. This insertion allows the flexor carpi ulnaris to flex the wrist and bend it toward the pinky side. The ulnar nerve passes between its two heads.</P>
+        <P>Common injuries can include cubital tunnel syndrome, tendinitis, and golfer's elbow. Compression of the ulnar nerve between the two heads can cause numbness in the ring and pinky fingers. Repetitive wrist flexion, like in golf or racquet sports, can cause tendinitis near the pisiform.</P>
+
+        <h3>Flexor Carpi Radialis</h3>
+        <P>Origin: Medial epicondyle, Humerus</P>
+        <P>Insertion: Base of 2nd and 3rd metacarpals</P>
+        <P>Function: Flexion and abduction of the wrist</P>
+        <P>Innervation: Median nerve (C6-C7)</P>
+        <P>The flexor carpi radialis is a long muscle that originates from the medial epicondyle of the humerus through the common flexor tendon. The fibers then run inferolaterally and form a tendon that passes through a groove in the trapezium before inserting onto the bases of the 2nd and 3rd metacarpals. This insertion and fiber angle allow the flexor carpi radialis to flex the wrist and bend it toward the thumb side. Its tendon is a common landmark for finding the radial pulse.</P>
+        <P>Common injuries can include tendinitis, golfer's elbow, and strains. Repetitive wrist flexion can inflame the tendon where it passes the trapezium, causing pain at the base of the thumb. Overuse at the common flexor origin is a cause of golfer's elbow.</P>
+
+        <h3>Palmaris Longus</h3>
+        <P>Origin: Medial epicondyle, Humerus</P>
+        <P>Insertion: Flexor retinaculum, Palmar aponeurosis</P>
+        <P>Function: Flexion of the wrist, tense palmar aponeurosis</P>
+        <P>Innervation: Median nerve (C7-C8)</P>
+        <P>The palmaris longus is a small, slender muscle that originates from the medial epicondyle of the humerus through the common flexor tendon. The fibers then form a long tendon that runs inferiorly over the flexor retinaculum and inserts into the palmar aponeurosis. This insertion allows the palmaris longus to weakly flex the wrist and tense the skin of the palm. The palmaris longus is missing in about 15% of people and can be seen by touching the thumb and pinky together while flexing the wrist.</P>
+        <P>Common injuries can include tendinitis and strains. Because it is not needed for normal function, the palmaris longus tendon is commonly harvested by surgeons as a graft for repairing other tendons and ligaments, like the UCL of the elbow in Tommy John surgery.</P>
       </div>
 
       <div id = "Forearm Extensors" class = "section">
         <h2>Extensors of the Forearm</h2>
-        <h3>Medial Pterygoid</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <h3>Supinator</h3>
+        <P>Origin: Lateral epicondyle, Humerus, Supinator crest, Ulna</P>
+        <P>Insertion: Lateral surface, Radius</P>
+        <P>Function: Supination of the forearm</P>
+        <P>Innervation: Deep branch of radial nerve (C5-C6)</P>
+        <P>The supinator is a broad muscle with two layers, each with their own origin. The superficial layer originates from the lateral epicondyle of the humerus and the radial collateral and annular ligaments, while the deep layer originates from the supinator crest of the ulna. The fibers then wrap around the upper radius and insert onto its lateral, posterior, and anterior surfaces. This insertion and fiber angle allow the supinator to rotate the radius and turn the palm upward. The deep branch of the radial nerve passes between its two layers.</P>
+        <P>Common injuries can include radial tunnel syndrome and posterior interosseous nerve compression. The arcade of Frohse, at the top of the supinator, is a common site where the nerve gets compressed, causing pain and weakness in extending the fingers. Repetitive twisting like using a screwdriver can strain the supinator.</P>
+
+        <h3>Abductor Pollicis Longus</h3>
+        <P>Origin: Posterior surface, Ulna, Radius, Interosseous membrane</P>
+        <P>Insertion: Base of 1st metacarpal</P>
+        <P>Function: Abduction and extension of the thumb</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The abductor pollicis longus is a long muscle that originates from the posterior surfaces of the ulna, radius, and interosseous membrane. The fibers then run inferolaterally, crossing over the wrist extensors, and insert onto the lateral side of the base of the 1st metacarpal. This insertion and fiber angle allow the abductor pollicis longus to move the thumb away from the palm. It lies right next to the extensor pollicis brevis, and together they form the front border of the anatomical snuffbox.</P>
+        <P>Common injuries can include De Quervain's tenosynovitis and intersection syndrome. De Quervain's is an inflammation of the tendon sheath it shares with the extensor pollicis brevis, causing pain on the thumb side of the wrist. Repetitive thumb movements like texting or lifting a baby are common causes.</P>
+
+        <h3>Extensor Pollicis Brevis</h3>
+        <P>Origin: Posterior surface, Radius, Interosseous membrane</P>
+        <P>Insertion: Base of proximal phalanx, Thumb</P>
+        <P>Function: Extension of the thumb</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor pollicis brevis is a short muscle that originates from the posterior surface of the radius and the interosseous membrane. The fibers then run inferolaterally beside the abductor pollicis longus and insert onto the base of the proximal phalanx of the thumb. This insertion allows the extensor pollicis brevis to straighten the thumb at its base. Its tendon forms part of the front border of the anatomical snuffbox.</P>
+        <P>Common injuries can include De Quervain's tenosynovitis and tendinitis. Because it shares a tendon sheath with the abductor pollicis longus, repetitive thumb and wrist movements can inflame both tendons together.</P>
+
+        <h3>Extensor Pollicis Longus</h3>
+        <P>Origin: Posterior surface, Ulna, Interosseous membrane</P>
+        <P>Insertion: Base of distal phalanx, Thumb</P>
+        <P>Function: Extension of the thumb</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor pollicis longus is a long muscle that originates from the middle third of the posterior surface of the ulna and the interosseous membrane. The fibers then form a tendon that hooks around Lister's tubercle of the radius and runs to the thumb, where it inserts onto the base of the distal phalanx. This insertion and path allow the extensor pollicis longus to straighten the whole thumb and pull it back. Its tendon forms the back border of the anatomical snuffbox.</P>
+        <P>Common injuries can include tendon ruptures and tenosynovitis. The tendon can rupture weeks after a distal radius fracture because it rubs over the injured bone at Lister's tubercle. This rupture is known as drummer boy's palsy since it was common in military drummers.</P>
+
+        <h3>Extensor Indicis</h3>
+        <P>Origin: Posterior surface, Ulna, Interosseous membrane</P>
+        <P>Insertion: Extensor expansion, Index finger</P>
+        <P>Function: Extension of the index finger</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor indicis is a narrow muscle that originates from the posterior surface of the lower ulna and the interosseous membrane. The fibers then form a tendon that runs alongside the extensor digitorum tendon to the index finger and inserts into its extensor expansion. This insertion allows the extensor indicis to straighten the index finger independently of the other fingers, which is why we can point.</P>
+        <P>Common injuries can include tendon lacerations and tenosynovitis. Like the extensor pollicis longus, its tendon is often used as a donor tendon in reconstructive hand surgery.</P>
+
+        <h3>Extensor Carpi Radialis Longus</h3>
+        <P>Origin: Lateral supracondylar ridge, Humerus</P>
+        <P>Insertion: Base of 2nd metacarpal</P>
+        <P>Function: Extension and abduction of the wrist</P>
+        <P>Innervation: Radial nerve (C6-C7)</P>
+        <P>The extensor carpi radialis longus is a long muscle that originates from the lateral supracondylar ridge of the humerus. The fibers then run inferiorly along the thumb side of the forearm and form a tendon that inserts onto the back of the base of the 2nd metacarpal. This insertion allows the extensor carpi radialis longus to extend the wrist and bend it toward the thumb side. It lies partly under the brachioradialis and is important for making a strong fist.</P>
+        <P>Common injuries can include tennis elbow, tendinitis, and intersection syndrome. Repetitive gripping with the wrist extended can strain its origin at the elbow. Intersection syndrome is an inflammation where the thumb tendons cross over the wrist extensor tendons, common in rowers.</P>
+
+        <h3>Brachioradialis</h3>
+        <P>Origin: Lateral supracondylar ridge, Humerus</P>
+        <P>Insertion: Styloid process, Radius</P>
+        <P>Function: Flexion of the forearm</P>
+        <P>Innervation: Radial nerve (C5-C6)</P>
+        <P>The brachioradialis is a long, superficial muscle that originates from the upper two thirds of the lateral supracondylar ridge of the humerus. The fibers then run inferiorly along the thumb side of the forearm and insert onto the lateral surface of the distal radius just above the styloid process. This insertion allows the brachioradialis to flex the elbow, and it works best when the forearm is halfway between palm up and palm down, like when holding a hammer. Though grouped with the extensors because of its location and radial nerve supply, it is actually a flexor of the elbow.</P>
+        <P>Common injuries can include strains and radial nerve damage. Repetitive hammering or lifting with the thumb up can strain the brachioradialis. Brachioradial pruritus is a condition causing itching over the muscle that is linked to nerve irritation in the neck.</P>
+
+        <h3>Extensor Digitorum</h3>
+        <P>Origin: Lateral epicondyle, Humerus</P>
+        <P>Insertion: Extensor expansions of fingers 2-5</P>
+        <P>Function: Extension of fingers 2-5 and wrist</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor digitorum is the main extensor of the fingers and originates from the lateral epicondyle of the humerus through the common extensor tendon. The fibers then run inferiorly down the back of the forearm and divide into four tendons that spread across the back of the hand and insert into the extensor expansions of the index through pinky fingers. This insertion allows the extensor digitorum to straighten the fingers and help extend the wrist. The tendons are connected near the knuckles, which is why it is hard to lift the ring finger by itself.</P>
+        <P>Common injuries can include tennis elbow, mallet finger, and tendon lacerations. Mallet finger is when the tendon tears from the tip of the finger, often from a ball hitting the fingertip. Overuse at the common extensor origin is a frequent contributor to tennis elbow.</P>
+
+        <h3>Extensor Digiti Minimi</h3>
+        <P>Origin: Lateral epicondyle, Humerus</P>
+        <P>Insertion: Extensor expansion, Pinky finger</P>
+        <P>Function: Extension of the pinky finger</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor digiti minimi is a slender muscle that originates from the lateral epicondyle of the humerus through the common extensor tendon. The fibers then run inferiorly beside the extensor digitorum and form a tendon that passes through its own compartment at the wrist before inserting into the extensor expansion of the pinky finger. This insertion allows the extensor digiti minimi to straighten the pinky independently from the other fingers.</P>
+        <P>Common injuries can include tendon ruptures and tenosynovitis. In people with rheumatoid arthritis, its tendon can rupture as it rubs over a worn down ulna at the wrist, known as Vaughan-Jackson syndrome.</P>
+
+        <h3>Extensor Carpi Radialis Brevis</h3>
+        <P>Origin: Lateral epicondyle, Humerus</P>
+        <P>Insertion: Base of 3rd metacarpal</P>
+        <P>Function: Extension and abduction of the wrist</P>
+        <P>Innervation: Deep branch of radial nerve (C7-C8)</P>
+        <P>The extensor carpi radialis brevis is a short muscle that originates from the lateral epicondyle of the humerus through the common extensor tendon. The fibers then run inferiorly beneath the extensor carpi radialis longus and form a tendon that inserts onto the back of the base of the 3rd metacarpal. This insertion allows the extensor carpi radialis brevis to extend the wrist and bend it toward the thumb side. It holds the wrist steady while the fingers grip.</P>
+        <P>Common injuries can include tennis elbow and tendinitis. The extensor carpi radialis brevis is the muscle most often involved in tennis elbow, where small tears and degeneration occur at its origin from repetitive gripping and backhand motions.</P>
+
+        <h3>Extensor Carpi Ulnaris</h3>
+        <P>Origin: Lateral epicondyle, Humerus, Posterior border, Ulna</P>
+        <P>Insertion: Base of 5th metacarpal</P>
+        <P>Function: Extension and adduction of the wrist</P>
+        <P>Innervation: Posterior interosseous nerve (C7-C8)</P>
+        <P>The extensor carpi ulnaris is a long muscle with two heads, each with their own origin. The humeral head originates from the lateral epicondyle of the humerus, while the ulnar head originates from the posterior border of the ulna. The fibers then run inferiorly along the pinky side of the forearm and form a tendon that runs through a groove in the ulna before inserting onto the base of the 5th metacarpal. This insertion allows the extensor carpi ulnaris to extend the wrist and bend it toward the pinky side.</P>
+        <P>Common injuries can include tendinitis and tendon subluxation. The tendon can snap out of its groove at the wrist during forceful twisting, which is common in tennis, golf, and rowing. This leads to pain and clicking on the pinky side of the wrist.</P>
       </div>
 
       <div id = "Hand" class = "section">
         <h2>Muscles of the Hand</h2>
-        <h3>Medial Pterygoid</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <h3>Dorsal Interossei</h3>
+        <P>Origin: Sides of adjacent metacarpals</P>
+        <P>Insertion: Proximal phalanges and extensor expansions of fingers 2-4</P>
+        <P>Function: Abduction of fingers 2-4, flexion of MCP joints, extension of IP joints</P>
+        <P>Innervation: Deep branch of ulnar nerve (C8-T1)</P>
+        <P>The dorsal interossei are four muscles with two heads each that originate from the sides of the two metacarpals they lie between. The fibers then run distally and insert onto the bases of the proximal phalanges and into the extensor expansions of the index, middle, and ring fingers. This insertion allows the dorsal interossei to spread the fingers away from the middle finger. A common way to remember this is DAB: Dorsal ABduct. They also help bend the knuckles while keeping the fingers straight.</P>
+        <P>Common injuries can include ulnar nerve damage and strains. Damage to the ulnar nerve at the elbow or wrist can cause wasting of the dorsal interossei, leaving visible hollows between the bones on the back of the hand.</P>
+
+        <h3>Palmar Interossei</h3>
+        <P>Origin: Sides of 2nd, 4th, and 5th metacarpals</P>
+        <P>Insertion: Proximal phalanges and extensor expansions of fingers 2, 4, and 5</P>
+        <P>Function: Adduction of fingers 2, 4, and 5, flexion of MCP joints, extension of IP joints</P>
+        <P>Innervation: Deep branch of ulnar nerve (C8-T1)</P>
+        <P>The palmar interossei are three small muscles that each originate from a single metacarpal on the side facing the middle finger. The fibers then run distally and insert onto the bases of the proximal phalanges and into the extensor expansions of the same fingers. This insertion allows the palmar interossei to bring the fingers together toward the middle finger. A common way to remember this is PAD: Palmar ADduct. They lie in front of the dorsal interossei in the palm.</P>
+        <P>Common injuries can include ulnar nerve damage. Weakness of the palmar interossei makes it hard to hold a piece of paper between the fingers, and can cause the pinky to drift away from the others, known as Wartenberg's sign.</P>
+
+        <h3>Thenar</h3>
+        <P>Origin: Flexor retinaculum, Scaphoid, Trapezium</P>
+        <P>Insertion: Proximal phalanx and 1st metacarpal, Thumb</P>
+        <P>Function: Abduction, flexion, and opposition of the thumb</P>
+        <P>Innervation: Recurrent branch of median nerve (C8-T1)</P>
+        <P>The thenar muscles are a group of three muscles made up of the abductor pollicis brevis, flexor pollicis brevis, and opponens pollicis. They originate from the flexor retinaculum and the scaphoid and trapezium bones. The fibers then run toward the thumb and insert onto the proximal phalanx of the thumb or along the 1st metacarpal. This insertion allows the thenar muscles to move the thumb across the palm to touch the other fingers, known as opposition. They form the fleshy bulge at the base of the thumb.</P>
+        <P>Common injuries can include carpal tunnel syndrome and nerve lacerations. Compression of the median nerve in the carpal tunnel can lead to weakness and wasting of the thenar muscles. Cuts at the base of the thumb can damage the recurrent branch of the median nerve.</P>
+
+        <h3>Hypothenar</h3>
+        <P>Origin: Pisiform, Hamate, Flexor retinaculum</P>
+        <P>Insertion: Proximal phalanx and 5th metacarpal, Pinky finger</P>
+        <P>Function: Abduction, flexion, and opposition of the pinky finger</P>
+        <P>Innervation: Deep branch of ulnar nerve (C8-T1)</P>
+        <P>The hypothenar muscles are a group of three muscles made up of the abductor digiti minimi, flexor digiti minimi brevis, and opponens digiti minimi. They originate from the pisiform, the hook of the hamate, and the flexor retinaculum. The fibers then run toward the pinky and insert onto the proximal phalanx of the pinky or along the 5th metacarpal. This insertion allows the hypothenar muscles to move the pinky away from the hand, bend it, and bring it across the palm. They form the fleshy bulge on the pinky side of the palm.</P>
+        <P>Common injuries can include ulnar nerve compression and hypothenar hammer syndrome. Repeatedly using the palm as a hammer can damage the ulnar artery and nerve in Guyon's canal, causing weakness and numbness of the pinky side of the hand. Cyclists can develop a similar compression from pressing on handlebars.</P>
+
+        <h3>Lumbricals</h3>
+        <P>Origin: Tendons of flexor digitorum profundus</P>
+        <P>Insertion: Extensor expansions of fingers 2-5</P>
+        <P>Function: Flexion of MCP joints, extension of IP joints</P>
+        <P>Innervation: Median nerve (lumbricals 1-2), Deep branch of ulnar nerve (lumbricals 3-4)</P>
+        <P>The lumbricals are four small, worm-like muscles that are unique because they originate from tendons instead of bone, coming from the tendons of the flexor digitorum profundus in the palm. The fibers then run along the thumb side of each finger and insert into the extensor expansions of the index through pinky fingers. This insertion allows the lumbricals to bend the knuckles while straightening the finger joints, like when holding a tray or writing. The two on the thumb side are supplied by the median nerve and the two on the pinky side by the ulnar nerve.</P>
+        <P>Common injuries can include nerve damage and lumbrical tears. Damage to the ulnar nerve can cause claw hand, where the ring and pinky fingers curl because the lumbricals cannot straighten them. Rock climbers can tear the lumbricals when gripping with only some fingers.</P>
+
+        <h3>Adductor Pollicis</h3>
+        <P>Origin: Capitate, Bases of 2nd and 3rd metacarpals, 3rd metacarpal shaft</P>
+        <P>Insertion: Proximal phalanx, Thumb</P>
+        <P>Function: Adduction of the thumb</P>
+        <P>Innervation: Deep branch of ulnar nerve (C8-T1)</P>
+        <P>The adductor pollicis is a fan shaped muscle with two heads, each with their own origin. The oblique head originates from the capitate and the bases of the 2nd and 3rd metacarpals, while the transverse head originates from the shaft of the 3rd metacarpal. The fibers then converge laterally and insert onto the base of the proximal phalanx of the thumb. This insertion and fiber angle allow the adductor pollicis to pull the thumb toward the palm, which is important for a strong pinch grip. It lies deep in the web space between the thumb and index finger.</P>
+        <P>Common injuries can include ulnar nerve damage and strains. Weakness of the adductor pollicis causes Froment's sign, where a person bends the tip of the thumb to make up for weakness when holding paper between the thumb and index finger.</P>
       </div>
 
       <div id = "Chest" class = "section">
         <h2>Muscles of the Chest</h2>
+        <h3>Diaphragm</h3>
+        <P>Origin: Xiphoid process, Lower 6 ribs, L1-L3 vertebrae</P>
+        <P>Insertion: Central tendon</P>
+        <P>Function: Inspiration, increase intra-abdominal pressure</P>
+        <P>Innervation: Phrenic nerve (C3-C5)</P>
+        <P>The diaphragm is a large, dome shaped muscle with three parts, each with their own origin. The sternal part originates from the back of the xiphoid process, the costal part originates from the inner surfaces of the lower six ribs, and the lumbar part originates from the upper lumbar vertebrae through two crura. The fibers then run superiorly and converge to insert into the central tendon at the top of the dome. This insertion allows the diaphragm to flatten when it contracts, pulling air into the lungs. The diaphragm separates the chest from the abdomen and has openings for the esophagus, aorta, and inferior vena cava.</P>
+        <P>Common injuries can include hiatal hernias, phrenic nerve damage, and traumatic ruptures. A hiatal hernia is when part of the stomach pushes up through the esophageal opening. Damage to the phrenic nerve can paralyze half of the diaphragm. Spasms of the diaphragm are what cause hiccups.</P>
+
+        <h3>Intercostals</h3>
+        <P>Origin: Ribs 1-11</P>
+        <P>Insertion: Ribs 2-12</P>
+        <P>Function: Elevate and depress ribs during breathing</P>
+        <P>Innervation: Intercostal nerves (T1-T11)</P>
+        <P>The intercostals are a group of muscles made up of the external, internal, and innermost intercostals that fill the spaces between the ribs. Each originates from the lower border of a rib. The fibers then run to the upper border of the rib below, with the external intercostals running inferoanteriorly and the internal intercostals running inferoposteriorly. This insertion and fiber angle allow the external intercostals to raise the ribs when breathing in, while the internal intercostals lower the ribs during forced breathing out. They also keep the spaces between the ribs from sucking in or bulging out.</P>
+        <P>Common injuries can include intercostal strains and nerve irritation. Sudden twisting movements, violent coughing, or direct trauma can strain the intercostals and cause sharp pain when breathing. Intercostal neuralgia is nerve pain along a rib, often after shingles or chest surgery.</P>
+
+        <h3>Subclavius</h3>
+        <P>Origin: 1st rib</P>
+        <P>Insertion: Inferior surface, Clavicle</P>
+        <P>Function: Depress and stabilize the clavicle</P>
+        <P>Innervation: Nerve to subclavius (C5-C6)</P>
+        <P>The subclavius is a small, triangular muscle that originates from the junction of the 1st rib and its cartilage. The fibers then run superolaterally and insert into a groove on the inferior surface of the middle third of the clavicle. This insertion and fiber angle allow the subclavius to pull the clavicle down and toward the sternum, keeping it steady during arm movements. It also helps protect the blood vessels and nerves under the clavicle if the bone breaks.</P>
+        <P>Common injuries can include thoracic outlet syndrome and trauma from clavicle fractures. A tight or enlarged subclavius can compress the nerves and vessels traveling to the arm, causing numbness and tingling in the hand.</P>
+
+        <h3>Pectoralis Minor</h3>
+        <P>Origin: Ribs 3-5</P>
+        <P>Insertion: Coracoid process, Scapula</P>
+        <P>Function: Depress and protract the scapula, elevate ribs</P>
+        <P>Innervation: Medial pectoral nerve (C8-T1)</P>
+        <P>The pectoralis minor is a thin, triangular muscle that originates from the outer surfaces of the 3rd through 5th ribs. The fibers then run superolaterally and converge to insert onto the coracoid process of the scapula. This insertion and fiber angle allow the pectoralis minor to pull the scapula forward and down against the chest wall. When the scapula is held still, it can also lift the ribs to help with forced breathing. It lies completely under the pectoralis major.</P>
+        <P>Common injuries can include tightness, thoracic outlet syndrome, and strains. Poor posture and rounded shoulders can shorten the pectoralis minor, which can compress the brachial plexus and axillary vessels beneath it. This is called pectoralis minor syndrome and can cause arm numbness.</P>
+
+        <h3>Serratus Anterior</h3>
+        <P>Origin: Ribs 1-8</P>
+        <P>Insertion: Medial border, Scapula</P>
+        <P>Function: Protraction and upward rotation of the scapula</P>
+        <P>Innervation: Long thoracic nerve (C5-C7)</P>
+        <P>The serratus anterior is a broad, saw toothed muscle that originates from the outer surfaces of the upper eight ribs. The fibers then run posteriorly, wrapping around the side of the chest, and insert onto the front of the medial border of the scapula. This insertion and fiber angle allow the serratus anterior to pull the scapula forward around the rib cage, like when throwing a punch, and rotate it upward when raising the arm overhead. It also holds the scapula flat against the rib cage.</P>
+        <P>Common injuries can include long thoracic nerve damage and strains. Injury to the long thoracic nerve, often from heavy backpacks or surgery, causes winged scapula where the shoulder blade sticks out from the back. Strains are common in boxers and swimmers.</P>
+
         <h3>Pectoralis Major</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Clavicle, Sternum, Costal cartilages 1-6</P>
+        <P>Insertion: Lateral lip of intertubercular sulcus, Humerus</P>
+        <P>Function: Adduction, medial rotation, and flexion of the arm</P>
+        <P>Innervation: Medial and lateral pectoral nerves (C5-T1)</P>
+        <P>The pectoralis major is a large, fan shaped muscle with two heads, each with their own origin. The clavicular head originates from the medial half of the clavicle, while the sternocostal head originates from the sternum, upper six costal cartilages, and the aponeurosis of the external oblique. The fibers then converge laterally, twisting before they insert onto the lateral lip of the intertubercular sulcus of the humerus. This insertion and fiber angle allow the pectoralis major to adduct and medially rotate the arm, while the clavicular head helps flex the arm. It forms most of the chest and the front wall of the armpit.</P>
+        <P>Common injuries can include tears, strains, and tendon ruptures. Ruptures of the pectoralis major tendon most commonly happen during heavy bench pressing when the bar is lowered. Strains are also common in contact sports and wrestling.</P>
       </div>
 
       <div id = "Superficial Back" class = "section">
         <h2>Superficial muscles of the Back</h2>
         <h3>Trapezius</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Occipital bone, Nuchal ligament, C7-T12 vertebrae</P>
+        <P>Insertion: Clavicle, Acromion, Spine of scapula</P>
+        <P>Function: Elevation, retraction, depression, and rotation of the scapula, extension of the head and neck</P>
+        <P>Innervation: Accessory nerve (CN XI), Cervical spinal nerves C3-C4</P>
+        <P>The trapezius is a large, flat, diamond shaped muscle with three parts, each with their own origin. The descending part originates from the occipital bone and nuchal ligament, the transverse part originates from the spinous processes of C7 through T3, and the ascending part originates from the spinous processes of T4 through T12. The fibers then converge laterally and insert onto the lateral third of the clavicle, the acromion, and the spine of the scapula. This insertion and fiber angle allow the upper fibers to lift the shoulders, the middle fibers to pull the shoulder blades together, and the lower fibers to pull them down. Together the upper and lower fibers rotate the scapula upward when raising the arm overhead.</P>
+        <P>Common injuries can include strains, tension headaches, and accessory nerve damage. Stress and poor posture are known to cause tightness and knots in the upper trapezius. Damage to the accessory nerve, often during neck surgery, can cause the shoulder to droop and make it hard to raise the arm overhead.</P>
+
+        <h3>Latissimus Dorsi</h3>
+        <P>Origin: T7-L5 vertebrae, Thoracolumbar fascia, Iliac crest, Ribs 9-12</P>
+        <P>Insertion: Floor of intertubercular sulcus, Humerus</P>
+        <P>Function: Extension, adduction, and medial rotation of the arm</P>
+        <P>Innervation: Thoracodorsal nerve (C6-C8)</P>
+        <P>The latissimus dorsi is the broadest muscle of the back and originates from the spinous processes of T7 through L5, the thoracolumbar fascia, the iliac crest, and the lower four ribs. The fibers then converge superolaterally, wrap around the teres major, and insert into the floor of the intertubercular sulcus of the humerus. This insertion and fiber angle allow the latissimus dorsi to pull the arm down and back, like in a pull up or swimming stroke. It also helps with forced breathing and with lifting the body when the arms are fixed.</P>
+        <P>Common injuries can include strains, tendon ruptures, and thoracodorsal nerve damage. Strains and tears of the latissimus dorsi are seen in baseball pitchers, swimmers, and climbers. Because it is so large and has its own blood supply, the latissimus dorsi is often used as a flap in reconstructive surgery.</P>
+
+        <h3>Erector Spinae</h3>
+        <P>Origin: Sacrum, Iliac crest, Lumbar and Thoracic vertebrae, Ribs</P>
+        <P>Insertion: Ribs, Thoracic and Cervical vertebrae, Temporal bone</P>
+        <P>Function: Extension and lateral flexion of the vertebral column and head</P>
+        <P>Innervation: Posterior rami of spinal nerves</P>
+        <P>The erector spinae is a group of muscles made up of the iliocostalis, longissimus, and spinalis, running alongside the spine from the pelvis to the skull. They originate from a common tendon attached to the sacrum, iliac crest, and lumbar spinous processes. The fibers then run superiorly and insert onto the ribs, the transverse and spinous processes of the vertebrae, and the mastoid process of the temporal bone. This insertion and fiber angle allow the erector spinae to straighten the back and bend it to the side when only one side contracts. They are the main muscles responsible for keeping the body upright.</P>
+        <P>Common injuries can include lower back strains, spasms, and chronic back pain. Lifting with a rounded back or sudden twisting are common causes of erector spinae strains. Sitting for long periods and weak core muscles can cause the erector spinae to fatigue and spasm.</P>
+
+        <h3>Levator Scapulae</h3>
+        <P>Origin: C1-C4 vertebrae</P>
+        <P>Insertion: Superior angle and Medial border, Scapula</P>
+        <P>Function: Elevation of the scapula, lateral flexion of the neck</P>
+        <P>Innervation: Dorsal scapular nerve (C5), Cervical spinal nerves C3-C4</P>
+        <P>The levator scapulae is a long, slender muscle that originates from the transverse processes of the first four cervical vertebrae. The fibers then run inferolaterally down the side of the neck and insert onto the superior angle and upper medial border of the scapula. This insertion and fiber angle allow the levator scapulae to lift the shoulder blade and rotate it downward. When the scapula is fixed, it bends the neck to the same side. It lies under the sternocleidomastoid and trapezius.</P>
+        <P>Common injuries can include strains, stiff neck, and trigger points. Sleeping in an awkward position or holding a phone between the ear and shoulder can cause the levator scapulae to tighten, leading to pain where the neck meets the shoulder blade.</P>
+
+        <h3>Rhomboid Major</h3>
+        <P>Origin: T2-T5 vertebrae</P>
+        <P>Insertion: Medial border, Scapula</P>
+        <P>Function: Retraction, elevation, and downward rotation of the scapula</P>
+        <P>Innervation: Dorsal scapular nerve (C4-C5)</P>
+        <P>The rhomboid major is a flat, rhombus shaped muscle that originates from the spinous processes of T2 through T5. The fibers then run inferolaterally and insert onto the medial border of the scapula below the spine. This insertion and fiber angle allow the rhomboid major to pull the shoulder blades together and rotate them downward. It lies under the trapezius and right below the rhomboid minor, with which it is often blended.</P>
+        <P>Common injuries can include strains and dorsal scapular nerve damage. Repetitive overhead work, rowing, and long hours hunched over a desk can strain the rhomboids, causing pain between the shoulder blades. Damage to the dorsal scapular nerve can weaken the rhomboids and cause the scapula to wing.</P>
+
+        <h3>Rhomboid Minor</h3>
+        <P>Origin: C7-T1 vertebrae, Nuchal ligament</P>
+        <P>Insertion: Medial border, Scapula</P>
+        <P>Function: Retraction, elevation, and downward rotation of the scapula</P>
+        <P>Innervation: Dorsal scapular nerve (C4-C5)</P>
+        <P>The rhomboid minor is a small, cylindrical muscle that originates from the lower nuchal ligament and the spinous processes of C7 and T1. The fibers then run inferolaterally and insert onto the medial border of the scapula at the level of the spine. This insertion and fiber angle allow the rhomboid minor to work with the rhomboid major to pull the shoulder blades together and rotate them downward. It lies under the trapezius and just above the rhomboid major.</P>
+        <P>Common injuries can include strains and postural pain. Like the rhomboid major, poor posture and repetitive pulling can strain the rhomboid minor, causing aching pain near the top of the shoulder blade.</P>
       </div>
 
       <div id = "Intrinsic Back" class = "section">
         <h2>Intrinsic muscles of the Back</h2>
-        <h3>Medial Pterygoid</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <h3>Semispinalis</h3>
+        <P>Origin: Transverse processes of C4-T10 vertebrae</P>
+        <P>Insertion: Spinous processes of C2-T4 vertebrae, Occipital bone</P>
+        <P>Function: Extension and contralateral rotation of the head and vertebral column</P>
+        <P>Innervation: Posterior rami of spinal nerves</P>
+        <P>The semispinalis is a deep muscle with three parts, the semispinalis capitis, cervicis, and thoracis, which together originate from the transverse processes of the lower cervical and thoracic vertebrae. The fibers then run superomedially, spanning four to six vertebrae, and insert onto the spinous processes of the upper thoracic and cervical vertebrae, while the capitis part inserts onto the occipital bone. This insertion and fiber angle allow the semispinalis to extend the head and spine and rotate them to the opposite side. The semispinalis capitis is the largest muscle at the back of the neck.</P>
+        <P>Common injuries can include neck strains, whiplash, and tension headaches. Forward head posture puts constant strain on the semispinalis capitis, which can irritate the greater occipital nerve that passes through it and cause headaches at the back of the head.</P>
+
+        <h3>Multifidus</h3>
+        <P>Origin: Sacrum, Ilium, Transverse processes of vertebrae</P>
+        <P>Insertion: Spinous processes of vertebrae 2-4 levels above</P>
+        <P>Function: Stabilize the vertebral column, extension and contralateral rotation</P>
+        <P>Innervation: Posterior rami of spinal nerves</P>
+        <P>The multifidus is a series of short, triangular muscle bundles that originate from the sacrum, posterior iliac spine, and the transverse processes of the lumbar, thoracic, and lower cervical vertebrae. The fibers then run superomedially, spanning two to four vertebrae, and insert onto the spinous processes above. This insertion and fiber angle allow the multifidus to hold each vertebra steady and help extend and rotate the spine. The multifidus is thickest in the lower back and is one of the most important muscles for spinal stability.</P>
+        <P>Common injuries can include atrophy and lower back pain. In people with chronic lower back pain, the multifidus often shrinks and fills with fat. Weakness of the multifidus can lead to instability of the spine and is a common target in physical therapy.</P>
+
+        <h3>Rotatores</h3>
+        <P>Origin: Transverse processes of vertebrae</P>
+        <P>Insertion: Lamina and spinous processes of vertebrae 1-2 levels above</P>
+        <P>Function: Stabilize the vertebral column, rotation and extension</P>
+        <P>Innervation: Posterior rami of spinal nerves</P>
+        <P>The rotatores are the smallest and deepest of the transversospinalis muscles. They originate from the transverse processes of the vertebrae. The fibers then run superomedially and insert onto the lamina or spinous process of the vertebra one level above for the short rotatores, or two levels above for the long rotatores. This insertion and fiber angle allow the rotatores to help with rotation and extension, though they mostly act as sensors that tell the brain the position of each vertebra. They are best developed in the thoracic region.</P>
+        <P>Common injuries can include strains and spasms related to back injuries. Because they are so small, they are rarely injured on their own, but sudden twisting movements can cause deep, localized pain next to the spine.</P>
+
+        <h3>Interspinales</h3>
+        <P>Origin: Spinous processes of vertebrae</P>
+        <P>Insertion: Spinous processes of vertebrae directly above</P>
+        <P>Function: Extension of the vertebral column</P>
+        <P>Innervation: Posterior rami of spinal nerves</P>
+        <P>The interspinales are short, paired muscles that originate from the top of the spinous process of a vertebra. The fibers then run vertically upward on either side of the interspinous ligament and insert onto the bottom of the spinous process of the vertebra directly above. This insertion and fiber angle allow the interspinales to help extend the spine. They are found mainly in the neck and lower back and are mostly absent in the middle of the thoracic spine.</P>
+        <P>Common injuries can include strains and spasms related to back injuries. Like other deep back muscles, they are rarely injured on their own, but can be strained during hyperextension of the neck or lower back.</P>
+
+        <h3>Intertransversarii</h3>
+        <P>Origin: Transverse processes of vertebrae</P>
+        <P>Insertion: Transverse processes of vertebrae directly above</P>
+        <P>Function: Lateral flexion and stabilization of the vertebral column</P>
+        <P>Innervation: Anterior and posterior rami of spinal nerves</P>
+        <P>The intertransversarii are small muscles that originate from the transverse process of a vertebra. The fibers then run vertically upward and insert onto the transverse process of the vertebra directly above. This insertion and fiber angle allow the intertransversarii to bend the spine to the side and help keep it stable. They are best developed in the neck and lower back, where they are split into front and back parts.</P>
+        <P>Common injuries can include strains and spasms. Sudden sideways bending of the neck or lower back can strain the intertransversarii, causing localized pain on one side of the spine.</P>
+
+        <h3>Quadratus Lumborum</h3>
+        <P>Origin: Iliac crest, Iliolumbar ligament</P>
+        <P>Insertion: 12th rib, Transverse processes of L1-L4 vertebrae</P>
+        <P>Function: Lateral flexion of the vertebral column, fix the 12th rib during inspiration</P>
+        <P>Innervation: Anterior rami of T12-L4 spinal nerves</P>
+        <P>The quadratus lumborum is a flat, square shaped muscle that originates from the iliac crest and the iliolumbar ligament. The fibers then run superiorly and insert onto the lower border of the 12th rib and the transverse processes of the first four lumbar vertebrae. This insertion and fiber angle allow the quadratus lumborum to bend the trunk to the side and hike the hip up. It also holds the 12th rib down to give the diaphragm a stable base during breathing. It lies deep in the lower back, behind the abdominal organs.</P>
+        <P>Common injuries can include strains, spasms, and trigger points. The quadratus lumborum is one of the most common sources of lower back pain. Lifting while twisting, standing on one leg, or having uneven leg lengths can overload it and cause sharp pain near the hip.</P>
       </div>
 
       <div id = "Abdomen" class = "section">
         <h2>Muscles of the Abdomen</h2>
-        <h3>Medial Pterygoid</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <h3>Pyramidalis</h3>
+        <P>Origin: Pubic crest, Pubic symphysis</P>
+        <P>Insertion: Linea alba</P>
+        <P>Function: Tense the linea alba</P>
+        <P>Innervation: Subcostal nerve (T12)</P>
+        <P>The pyramidalis is a small, triangular muscle that originates from the pubic crest and the front of the pubic symphysis. The fibers then run superomedially and insert into the linea alba about halfway between the pubis and the belly button. This insertion and fiber angle allow the pyramidalis to tighten the linea alba. It lies in front of the bottom of the rectus abdominis and is missing in about 20% of people.</P>
+        <P>Common injuries can include strains and injuries from surgery. Because of its location, the pyramidalis can be affected during C-sections or other lower abdominal surgeries. It may also be involved in groin pain in athletes.</P>
+
+        <h3>Transversus Abdominis</h3>
+        <P>Origin: Costal cartilages 7-12, Thoracolumbar fascia, Iliac crest, Inguinal ligament</P>
+        <P>Insertion: Linea alba, Pubic crest, Pecten pubis</P>
+        <P>Function: Compress abdominal contents, stabilize the trunk</P>
+        <P>Innervation: Thoracoabdominal nerves (T7-T11), Subcostal nerve (T12), Iliohypogastric and Ilioinguinal nerves (L1)</P>
+        <P>The transversus abdominis is the deepest of the flat abdominal muscles and originates from the inner surfaces of the lower six costal cartilages, the thoracolumbar fascia, the iliac crest, and the inguinal ligament. The fibers then run horizontally around the abdomen and insert into the linea alba, pubic crest, and pecten pubis. This insertion and fiber angle allow the transversus abdominis to act like a corset, pulling the belly in and compressing the abdominal organs. It is one of the first muscles to activate before movement, helping stabilize the spine.</P>
+        <P>Common injuries can include hernias and weakness after pregnancy or surgery. Weakness of the transversus abdominis is linked to lower back pain and poor core stability. Pregnancy and abdominal surgery can stretch or weaken it.</P>
+
+        <h3>Obliques</h3>
+        <P>Origin: Ribs 5-12, Thoracolumbar fascia, Iliac crest, Inguinal ligament</P>
+        <P>Insertion: Linea alba, Pubic tubercle, Iliac crest, Ribs 10-12</P>
+        <P>Function: Rotation and lateral flexion of the trunk, compress abdominal contents</P>
+        <P>Innervation: Thoracoabdominal nerves (T7-T11), Subcostal nerve (T12), Iliohypogastric and Ilioinguinal nerves (L1)</P>
+        <P>The obliques are a pair of muscles on each side made up of the external and internal obliques. The external oblique originates from the outer surfaces of ribs 5 through 12, and its fibers run inferomedially, like putting your hands in your pockets, to insert into the linea alba, pubic tubercle, and iliac crest. The internal oblique lies under it and originates from the thoracolumbar fascia, iliac crest, and inguinal ligament, with fibers running superomedially to insert onto the lower ribs and linea alba. This insertion and fiber angle allow the obliques to twist and bend the trunk. The external oblique on one side works with the internal oblique on the other side to rotate the body.</P>
+        <P>Common injuries can include strains, side strains, and inguinal hernias. Side strains are common in cricket bowlers, baseball pitchers, and golfers due to forceful twisting. The inguinal canal passes through the oblique aponeuroses, making the area a common site for hernias.</P>
+
+        <h3>Rectus Abdominis</h3>
+        <P>Origin: Pubic crest, Pubic symphysis</P>
+        <P>Insertion: Xiphoid process, Costal cartilages 5-7</P>
+        <P>Function: Flexion of the trunk, compress abdominal contents</P>
+        <P>Innervation: Thoracoabdominal nerves (T7-T11), Subcostal nerve (T12)</P>
+        <P>The rectus abdominis is a long, flat, paired muscle that originates from the pubic crest and pubic symphysis. The fibers then run vertically upward on either side of the linea alba and insert onto the xiphoid process and the costal cartilages of ribs 5 through 7. This insertion allows the rectus abdominis to bend the trunk forward, like in a crunch, and to tilt the pelvis backward. It is crossed by three tendinous intersections, which create the "six pack" look, and is enclosed in the rectus sheath.</P>
+        <P>Common injuries can include strains, diastasis recti, and hematomas. Diastasis recti is when the two sides of the rectus abdominis separate at the linea alba, most common during and after pregnancy. Strains can occur in sports that involve sudden trunk flexion or twisting, like tennis serves.</P>
       </div>
 
       <div id = "Glutes" class = "section">
         <h2>Muscles of the Glutes</h2>
+        <h3>Gluteus Minimus</h3>
+        <P>Origin: External surface, Ilium</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Abduction and medial rotation of the thigh, stabilize pelvis</P>
+        <P>Innervation: Superior gluteal nerve (L4-S1)</P>
+        <P>The gluteus minimus is the smallest and deepest of the gluteal muscles and originates from the external surface of the ilium between the anterior and inferior gluteal lines. The fibers then converge inferolaterally and insert onto the front of the greater trochanter of the femur. This insertion and fiber angle allow the gluteus minimus to move the thigh away from the body and rotate it inward. Most importantly, it keeps the pelvis level when standing on one leg, like when walking. It lies completely under the gluteus medius.</P>
+        <P>Common injuries can include tendinopathy, tears, and superior gluteal nerve damage. Gluteal tendinopathy causes pain on the outside of the hip and is common in middle aged women and runners. Damage to the superior gluteal nerve, sometimes from injections, causes the Trendelenburg sign, where the hip drops on the opposite side when walking.</P>
+
+        <h3>Piriformis</h3>
+        <P>Origin: Anterior surface, Sacrum</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Lateral rotation of the thigh, abduction of the flexed thigh</P>
+        <P>Innervation: Nerve to piriformis (S1-S2)</P>
+        <P>The piriformis is a flat, pear shaped muscle that originates from the front surface of the sacrum. The fibers then run laterally through the greater sciatic foramen and insert onto the top of the greater trochanter of the femur. This insertion and fiber angle allow the piriformis to rotate the thigh outward, and to move it away from the body when the hip is bent. The piriformis is an important landmark because the sciatic nerve usually passes just below it, and in some people passes through it.</P>
+        <P>Common injuries can include piriformis syndrome and strains. Piriformis syndrome is when a tight or swollen piriformis compresses the sciatic nerve, causing pain, tingling, or numbness down the back of the leg. Sitting for long periods or on a wallet are known to make it worse.</P>
+
+        <h3>Obturator Internus</h3>
+        <P>Origin: Obturator membrane, Pelvic surface of hip bone</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Lateral rotation of the thigh, abduction of the flexed thigh, stabilize hip</P>
+        <P>Innervation: Nerve to obturator internus (L5-S2)</P>
+        <P>The obturator internus is a fan shaped muscle that originates from the inner surface of the obturator membrane and the surrounding bone inside the pelvis. The fibers then converge to a tendon that bends sharply around the lesser sciatic notch and runs laterally to insert onto the medial surface of the greater trochanter of the femur. This insertion and path allow the obturator internus to rotate the thigh outward and help hold the head of the femur in the hip socket. The superior and inferior gemellus muscles run along either side of its tendon.</P>
+        <P>Common injuries can include strains, deep gluteal syndrome, and pelvic floor pain. Because part of it lines the pelvic wall, tightness of the obturator internus can cause pelvic pain. Like the piriformis, it can also irritate the sciatic nerve, causing pain deep in the buttock.</P>
+
+        <h3>Iliopsoas</h3>
+        <P>Origin: T12-L5 vertebrae, Iliac fossa</P>
+        <P>Insertion: Lesser trochanter, Femur</P>
+        <P>Function: Flexion of the thigh, flexion of the trunk</P>
+        <P>Innervation: Femoral nerve (L2-L4), Anterior rami of L1-L3 spinal nerves</P>
+        <P>The iliopsoas is a combination of two muscles, the psoas major and iliacus, each with their own origin. The psoas major originates from the sides of the vertebral bodies and transverse processes of T12 through L5, while the iliacus originates from the iliac fossa on the inner surface of the pelvis. The fibers then join and run inferiorly under the inguinal ligament and insert onto the lesser trochanter of the femur. This insertion and fiber angle allow the iliopsoas to lift the thigh toward the chest, and when the leg is fixed, to bend the trunk forward, like in a sit up. It is the strongest hip flexor.</P>
+        <P>Common injuries can include tightness, tendinitis, and snapping hip. Sitting for long periods can shorten the iliopsoas, pulling on the lower spine and causing back pain. Snapping hip syndrome is when the iliopsoas tendon catches over bone in the hip and is common in dancers and runners.</P>
+
+        <h3>Obturator Externus</h3>
+        <P>Origin: External surface of obturator membrane, Pubis, Ischium</P>
+        <P>Insertion: Trochanteric fossa, Femur</P>
+        <P>Function: Lateral rotation of the thigh, stabilize hip</P>
+        <P>Innervation: Obturator nerve (L3-L4)</P>
+        <P>The obturator externus is a flat, triangular muscle that originates from the outer surface of the obturator membrane and the surrounding pubis and ischium. The fibers then converge and run posterolaterally under the neck of the femur to insert into the trochanteric fossa of the femur. This insertion and fiber angle allow the obturator externus to rotate the thigh outward and hold the head of the femur in the socket. It is the deepest muscle of the upper inner thigh.</P>
+        <P>Common injuries can include strains and obturator nerve compression. Strains of the obturator externus are seen in athletes who perform quick changes in direction, like soccer and hockey players, and cause deep groin or hip pain.</P>
+
+        <h3>Superior Gemellus</h3>
+        <P>Origin: Ischial spine</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Lateral rotation of the thigh, stabilize hip</P>
+        <P>Innervation: Nerve to obturator internus (L5-S2)</P>
+        <P>The superior gemellus is a small, narrow muscle that originates from the outer surface of the ischial spine. The fibers then run laterally along the upper border of the obturator internus tendon and blend with it before inserting onto the medial surface of the greater trochanter of the femur. This insertion and fiber angle allow the superior gemellus to help the obturator internus rotate the thigh outward and stabilize the hip. It lies just below the piriformis.</P>
+        <P>Common injuries can include strains and deep gluteal syndrome. It is rarely injured on its own, but can be involved in deep buttock pain along with the piriformis and obturator internus.</P>
+
+        <h3>Inferior Gemellus</h3>
+        <P>Origin: Ischial tuberosity</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Lateral rotation of the thigh, stabilize hip</P>
+        <P>Innervation: Nerve to quadratus femoris (L4-S1)</P>
+        <P>The inferior gemellus is a small, narrow muscle that originates from the upper part of the ischial tuberosity. The fibers then run laterally along the lower border of the obturator internus tendon and blend with it before inserting onto the medial surface of the greater trochanter of the femur. This insertion and fiber angle allow the inferior gemellus to help the obturator internus rotate the thigh outward and stabilize the hip. It lies just above the quadratus femoris.</P>
+        <P>Common injuries can include strains and deep gluteal syndrome. Like the superior gemellus, it is rarely injured on its own, but can be involved in deep buttock pain and sciatic nerve irritation.</P>
+
+        <h3>Quadratus Femoris</h3>
+        <P>Origin: Ischial tuberosity</P>
+        <P>Insertion: Quadrate tubercle, Femur</P>
+        <P>Function: Lateral rotation of the thigh, stabilize hip</P>
+        <P>Innervation: Nerve to quadratus femoris (L4-S1)</P>
+        <P>The quadratus femoris is a flat, square shaped muscle that originates from the lateral border of the ischial tuberosity. The fibers then run horizontally and insert onto the quadrate tubercle on the intertrochanteric crest of the femur. This insertion and fiber angle allow the quadratus femoris to rotate the thigh outward and hold the head of the femur in the hip socket. It is the lowest of the short lateral rotators of the hip.</P>
+        <P>Common injuries can include strains and ischiofemoral impingement. Ischiofemoral impingement is when the quadratus femoris gets pinched between the ischium and femur, causing pain deep in the buttock or groin.</P>
+
         <h3>Gluteus Maximus</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Ilium, Sacrum, Coccyx, Sacrotuberous ligament</P>
+        <P>Insertion: Iliotibial tract, Gluteal tuberosity, Femur</P>
+        <P>Function: Extension and lateral rotation of the thigh</P>
+        <P>Innervation: Inferior gluteal nerve (L5-S2)</P>
+        <P>The gluteus maximus is the largest and most superficial of the gluteal muscles and originates from the back of the ilium, the sacrum, the coccyx, and the sacrotuberous ligament. The fibers then run inferolaterally and insert into the iliotibial tract and the gluteal tuberosity of the femur. This insertion and fiber angle allow the gluteus maximus to extend the thigh, like when standing up from a chair, climbing stairs, or running. It also rotates the thigh outward and helps keep the knee stable through the iliotibial tract. It is the largest muscle in the body and gives the buttocks their shape.</P>
+        <P>Common injuries can include strains, tendinopathy, and weakness. Strains can occur during sprinting or heavy squatting. Weakness or underuse of the gluteus maximus from sitting for long periods is linked to lower back pain and knee problems.</P>
+
+        <h3>Gluteus Medius</h3>
+        <P>Origin: External surface, Ilium</P>
+        <P>Insertion: Greater trochanter, Femur</P>
+        <P>Function: Abduction and medial rotation of the thigh, stabilize pelvis</P>
+        <P>Innervation: Superior gluteal nerve (L4-S1)</P>
+        <P>The gluteus medius is a broad, fan shaped muscle that originates from the external surface of the ilium between the anterior and posterior gluteal lines. The fibers then converge inferiorly and insert onto the lateral surface of the greater trochanter of the femur. This insertion and fiber angle allow the gluteus medius to move the thigh away from the body, with the front fibers rotating it inward. It is the main muscle that keeps the pelvis level when walking or standing on one leg. It lies partly under the gluteus maximus and over the gluteus minimus.</P>
+        <P>Common injuries can include tendinopathy, tears, and superior gluteal nerve damage. Weakness of the gluteus medius causes the hip to drop on the opposite side when walking, known as the Trendelenburg gait. Tendinopathy and bursitis on the outside of the hip are common in runners and older adults.</P>
+
+        <h3>Tensor Fasciae Latae</h3>
+        <P>Origin: Anterior superior iliac spine, Iliac crest</P>
+        <P>Insertion: Iliotibial tract</P>
+        <P>Function: Abduction, flexion, and medial rotation of the thigh, stabilize knee</P>
+        <P>Innervation: Superior gluteal nerve (L4-S1)</P>
+        <P>The tensor fasciae latae is a small muscle that originates from the anterior superior iliac spine and the front of the iliac crest. The fibers then run inferiorly and slightly backward and insert into the iliotibial tract a third of the way down the thigh. This insertion and fiber angle allow the tensor fasciae latae to help flex, abduct, and rotate the thigh inward. By tightening the iliotibial tract, it also helps keep the knee stable when standing.</P>
+        <P>Common injuries can include tightness, strains, and IT band syndrome. A tight tensor fasciae latae pulls on the iliotibial tract and can lead to pain on the outside of the knee, common in runners and cyclists.</P>
       </div>
 
       <div id = "Quads" class = "section">
         <h2>Extensors of the Leg</h2>
+        <h3>Vastus Intermedius</h3>
+        <P>Origin: Anterior and lateral surfaces, Femur</P>
+        <P>Insertion: Tibial tuberosity via Patellar ligament</P>
+        <P>Function: Extension of the leg</P>
+        <P>Innervation: Femoral nerve (L2-L4)</P>
+        <P>The vastus intermedius is a deep quadriceps muscle that originates from the upper two thirds of the front and lateral surfaces of the femur. The fibers then run inferiorly and join the other quadriceps to form the quadriceps tendon, which wraps around the patella and continues as the patellar ligament to insert onto the tibial tuberosity. This insertion allows the vastus intermedius to straighten the knee. It lies directly under the rectus femoris and between the vastus lateralis and medialis.</P>
+        <P>Common injuries can include contusions, strains, and myositis ossificans. Because it lies right against the femur, direct hits to the front of the thigh, known as a "charley horse", can crush the vastus intermedius against the bone. Severe bruises can cause bone to form within the muscle.</P>
+
+        <h3>Sartorius</h3>
+        <P>Origin: Anterior superior iliac spine</P>
+        <P>Insertion: Medial surface of tibia (Pes anserinus)</P>
+        <P>Function: Flexion, abduction, and lateral rotation of the thigh, flexion of the leg</P>
+        <P>Innervation: Femoral nerve (L2-L3)</P>
+        <P>The sartorius is a long, thin, strap like muscle that originates from the anterior superior iliac spine. The fibers then run inferomedially across the front of the thigh and insert onto the upper medial surface of the tibia as part of the pes anserinus. This insertion and fiber angle allow the sartorius to flex, abduct, and laterally rotate the hip while flexing the knee, like when sitting cross legged. It is the longest muscle in the body and its name comes from the Latin word for tailor.</P>
+        <P>Common injuries can include avulsion fractures, strains, and pes anserine bursitis. In teenagers, a forceful kick or sprint can pull the sartorius off the anterior superior iliac spine along with a piece of bone. Overuse can inflame the bursa at its insertion on the inner knee.</P>
+
         <h3>Rectus Femoris</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Anterior inferior iliac spine, Ilium</P>
+        <P>Insertion: Tibial tuberosity via Patellar ligament</P>
+        <P>Function: Extension of the leg, flexion of the thigh</P>
+        <P>Innervation: Femoral nerve (L2-L4)</P>
+        <P>The rectus femoris is a long, spindle shaped muscle with two heads, each with their own origin. The straight head originates from the anterior inferior iliac spine, while the reflected head originates from the ilium just above the hip socket. The fibers then run inferiorly down the middle of the thigh and join the other quadriceps to form the quadriceps tendon, which inserts onto the tibial tuberosity through the patellar ligament. This insertion allows the rectus femoris to straighten the knee, and because it crosses the hip, it is the only quadriceps muscle that also flexes the thigh.</P>
+        <P>Common injuries can include strains, tears, and avulsion injuries. The rectus femoris is the most commonly strained quadriceps muscle because it crosses two joints. Kicking and sprinting are common causes, and in young athletes it can pull off its bony origin.</P>
+
+        <h3>Vastus Lateralis</h3>
+        <P>Origin: Greater trochanter and Linea aspera, Femur</P>
+        <P>Insertion: Tibial tuberosity via Patellar ligament</P>
+        <P>Function: Extension of the leg</P>
+        <P>Innervation: Femoral nerve (L2-L4)</P>
+        <P>The vastus lateralis is the largest of the quadriceps muscles and originates from the greater trochanter and the lateral lip of the linea aspera of the femur. The fibers then run inferomedially down the outer thigh and join the other quadriceps to form the quadriceps tendon, which inserts onto the tibial tuberosity through the patellar ligament. This insertion and fiber angle allow the vastus lateralis to straighten the knee. Because it pulls slightly outward, it must be balanced by the vastus medialis to keep the kneecap tracking properly.</P>
+        <P>Common injuries can include strains, contusions, and patellofemoral pain. An imbalance between a strong vastus lateralis and a weak vastus medialis can pull the kneecap outward and cause pain at the front of the knee. It is also a common site for muscle biopsies and injections.</P>
+
+        <h3>Vastus Medialis</h3>
+        <P>Origin: Intertrochanteric line and Linea aspera, Femur</P>
+        <P>Insertion: Tibial tuberosity via Patellar ligament</P>
+        <P>Function: Extension of the leg, stabilize the patella</P>
+        <P>Innervation: Femoral nerve (L2-L4)</P>
+        <P>The vastus medialis is a teardrop shaped muscle that originates from the intertrochanteric line and the medial lip of the linea aspera of the femur. The fibers then run inferolaterally down the inner thigh and join the other quadriceps to form the quadriceps tendon, which inserts onto the tibial tuberosity through the patellar ligament. This insertion and fiber angle allow the vastus medialis to straighten the knee, with its lowest fibers, called the VMO, pulling the kneecap inward to keep it centered. It forms the bulge on the inner side of the knee.</P>
+        <P>Common injuries can include weakness, atrophy, and patellofemoral pain. The vastus medialis is often the first muscle to weaken after a knee injury or surgery. This weakness allows the kneecap to drift outward, causing pain and sometimes dislocation.</P>
+
+        <h3>Adductor Longus</h3>
+        <P>Origin: Body of pubis</P>
+        <P>Insertion: Linea aspera, Femur</P>
+        <P>Function: Adduction and flexion of the thigh</P>
+        <P>Innervation: Obturator nerve (L2-L4)</P>
+        <P>The adductor longus is a large, fan shaped muscle that originates from the body of the pubis just below the pubic crest. The fibers then run inferolaterally and insert onto the middle third of the linea aspera of the femur. This insertion and fiber angle allow the adductor longus to pull the thigh toward the midline and help flex it. It is the most superficial of the adductors and forms the inner border of the femoral triangle.</P>
+        <P>Common injuries can include groin strains and tendinopathy. The adductor longus is the most commonly injured muscle in a groin pull, especially in soccer, hockey, and other sports with quick changes of direction and kicking.</P>
+
+        <h3>Adductor Brevis</h3>
+        <P>Origin: Body and inferior ramus, Pubis</P>
+        <P>Insertion: Linea aspera, Femur</P>
+        <P>Function: Adduction and flexion of the thigh</P>
+        <P>Innervation: Obturator nerve (L2-L4)</P>
+        <P>The adductor brevis is a short, triangular muscle that originates from the body and inferior ramus of the pubis. The fibers then run inferolaterally and insert onto the upper part of the linea aspera of the femur. This insertion and fiber angle allow the adductor brevis to pull the thigh toward the midline and help flex it. It lies under the adductor longus and pectineus, and the obturator nerve splits around it.</P>
+        <P>Common injuries can include groin strains and obturator nerve compression. Like the other adductors, sports involving sudden side to side movement can strain the adductor brevis.</P>
+
+        <h3>Adductor Magnus</h3>
+        <P>Origin: Inferior ramus of pubis, Ischial ramus, Ischial tuberosity</P>
+        <P>Insertion: Linea aspera and Adductor tubercle, Femur</P>
+        <P>Function: Adduction, flexion, and extension of the thigh</P>
+        <P>Innervation: Obturator nerve (L2-L4), Tibial nerve (L4)</P>
+        <P>The adductor magnus is a large, triangular muscle with two parts, each with their own origin. The adductor part originates from the inferior ramus of the pubis and the ischial ramus, while the hamstring part originates from the ischial tuberosity. The fibers then spread out and insert along the linea aspera and onto the adductor tubercle of the femur. This insertion allows the adductor part to adduct and flex the thigh, while the hamstring part extends it. It is the largest and deepest of the adductors, and the femoral artery passes through a gap in it called the adductor hiatus.</P>
+        <P>Common injuries can include strains and tendinopathy. Strains of the adductor magnus are common in sprinters and those doing heavy squats. Because its hamstring part acts like a hamstring, its injuries are sometimes mistaken for hamstring strains.</P>
+
+        <h3>Gracilis</h3>
+        <P>Origin: Body and inferior ramus, Pubis</P>
+        <P>Insertion: Medial surface of tibia (Pes anserinus)</P>
+        <P>Function: Adduction of the thigh, flexion and medial rotation of the leg</P>
+        <P>Innervation: Obturator nerve (L2-L3)</P>
+        <P>The gracilis is a long, thin muscle that originates from the body and inferior ramus of the pubis. The fibers then run vertically down the inner thigh and insert onto the upper medial surface of the tibia as part of the pes anserinus. This insertion allows the gracilis to pull the thigh toward the midline, bend the knee, and rotate the leg inward. It is the most superficial muscle of the inner thigh and its name comes from the Latin word for slender.</P>
+        <P>Common injuries can include groin strains and pes anserine bursitis. Because it is not needed for normal function, the gracilis is commonly harvested by surgeons as a graft for knee ligament repairs and for facial reanimation surgery.</P>
+
+        <h3>Pectineus</h3>
+        <P>Origin: Pectineal line, Pubis</P>
+        <P>Insertion: Pectineal line, Femur</P>
+        <P>Function: Adduction and flexion of the thigh</P>
+        <P>Innervation: Femoral nerve (L2-L3), Obturator nerve (L3)</P>
+        <P>The pectineus is a flat, square shaped muscle that originates from the pectineal line on the superior ramus of the pubis. The fibers then run inferolaterally and insert onto the pectineal line of the femur, just below the lesser trochanter. This insertion and fiber angle allow the pectineus to pull the thigh toward the midline and flex it. It forms part of the floor of the femoral triangle and often has nerve supply from both the femoral and obturator nerves.</P>
+        <P>Common injuries can include groin strains and tightness. Strains of the pectineus can happen during sprinting, kicking, or splits and cause pain high in the groin.</P>
       </div>
 
       <div id = "Hamstrings" class = "section">
         <h2>Flexors of the Leg</h2>
         <h3>Biceps Femoris</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Ischial tuberosity, Linea aspera, Femur</P>
+        <P>Insertion: Head of fibula</P>
+        <P>Function: Flexion and lateral rotation of the leg, extension of the thigh</P>
+        <P>Innervation: Tibial nerve (L5-S2), Common fibular nerve (L5-S2)</P>
+        <P>The biceps femoris is a long muscle with two heads, each with their own origin. The long head originates from the ischial tuberosity, while the short head originates from the lateral lip of the linea aspera of the femur. The fibers then run inferolaterally and join into a tendon that inserts onto the head of the fibula. This insertion and fiber angle allow the biceps femoris to bend the knee and rotate the leg outward, while the long head also extends the thigh. It forms the outer hamstring tendon at the back of the knee.</P>
+        <P>Common injuries can include strains, tears, and avulsions. The long head of the biceps femoris is the most commonly injured hamstring, especially during sprinting when the muscle is stretched while contracting. Severe injuries can pull the tendon off the ischial tuberosity.</P>
+
+        <h3>Semitendinosus</h3>
+        <P>Origin: Ischial tuberosity</P>
+        <P>Insertion: Medial surface of tibia (Pes anserinus)</P>
+        <P>Function: Flexion and medial rotation of the leg, extension of the thigh</P>
+        <P>Innervation: Tibial nerve (L5-S2)</P>
+        <P>The semitendinosus is a long, superficial muscle that originates from the ischial tuberosity along with the long head of the biceps femoris. The fibers then run inferiorly down the back of the thigh and form a long tendon that inserts onto the upper medial surface of the tibia as part of the pes anserinus. This insertion allows the semitendinosus to bend the knee and rotate the leg inward, and to extend the thigh. It gets its name from its long tendon, which makes up nearly half of the muscle.</P>
+        <P>Common injuries can include strains and pes anserine bursitis. The semitendinosus tendon is one of the most common grafts used to reconstruct a torn ACL. Strains often happen during high speed running or kicking.</P>
+
+        <h3>Semimembranosus</h3>
+        <P>Origin: Ischial tuberosity</P>
+        <P>Insertion: Medial condyle, Tibia</P>
+        <P>Function: Flexion and medial rotation of the leg, extension of the thigh</P>
+        <P>Innervation: Tibial nerve (L5-S2)</P>
+        <P>The semimembranosus is a broad, flat muscle that originates from the ischial tuberosity through a thin, membrane like tendon. The fibers then run inferiorly under the semitendinosus and insert onto the back of the medial condyle of the tibia. This insertion allows the semimembranosus to bend the knee and rotate the leg inward, and to extend the thigh. It also sends fibers to the back of the knee capsule and helps pull the medial meniscus out of the way when the knee bends.</P>
+        <P>Common injuries can include strains, tendinopathy, and Baker's cysts. Strains are common in dancers and kicking sports where the hamstring is stretched. A Baker's cyst is a fluid filled swelling behind the knee that often forms between the semimembranosus and the gastrocnemius.</P>
+
+        <h3>Iliotibial Tract</h3>
+        <P>Origin: Iliac crest, Tensor fasciae latae, Gluteus maximus</P>
+        <P>Insertion: Lateral condyle of tibia (Gerdy's tubercle)</P>
+        <P>Function: Stabilize the knee and hip, assist in extension, abduction, and lateral rotation of the thigh</P>
+        <P>Innervation: None (fascia), Tensor fasciae latae and Gluteus maximus act through it</P>
+        <P>The iliotibial tract, also called the IT band, is a thick band of fascia rather than a true muscle. It originates from the iliac crest and receives fibers from the tensor fasciae latae and gluteus maximus. The fibers then run inferiorly down the outside of the thigh and insert onto Gerdy's tubercle on the lateral condyle of the tibia. This insertion allows the iliotibial tract to transfer the pull of the muscles attached to it, helping stabilize the hip and knee while standing and walking. It lies over the vastus lateralis.</P>
+        <P>Common injuries can include IT band syndrome and external snapping hip. IT band syndrome causes pain on the outside of the knee, as the band rubs over the femur, and is very common in runners and cyclists. Snapping hip occurs when the band catches over the greater trochanter.</P>
       </div>
 
       <div id = "Lower Leg" class = "section">
         <h2>Muscles of the Lower Leg</h2>
+        <h3>Soleus</h3>
+        <P>Origin: Head and Posterior surface, Fibula, Soleal line, Tibia</P>
+        <P>Insertion: Calcaneus via Calcaneal tendon</P>
+        <P>Function: Plantar flexion of the foot</P>
+        <P>Innervation: Tibial nerve (S1-S2)</P>
+        <P>The soleus is a broad, flat muscle that originates from the back of the head and upper shaft of the fibula and the soleal line of the tibia. The fibers then run inferiorly and join the gastrocnemius to form the calcaneal (Achilles) tendon, which inserts onto the back of the calcaneus. This insertion allows the soleus to point the foot down. Because it does not cross the knee, it works hardest when the knee is bent and is important for keeping the body upright while standing. It lies under the gastrocnemius and acts as a "second heart" by pumping blood back up from the legs.</P>
+        <P>Common injuries can include strains, Achilles tendinopathy, and compartment syndrome. Soleus strains are common in distance runners and cause deep, lower calf pain. Overuse can contribute to Achilles tendon problems.</P>
+
+        <h3>Flexor Hallucis Longus</h3>
+        <P>Origin: Posterior surface, Fibula, Interosseous membrane</P>
+        <P>Insertion: Distal phalanx, Big toe</P>
+        <P>Function: Flexion of the big toe, plantar flexion of the foot</P>
+        <P>Innervation: Tibial nerve (S2-S3)</P>
+        <P>The flexor hallucis longus is a long, strong muscle that originates from the lower two thirds of the back of the fibula and the interosseous membrane. The fibers then form a tendon that runs behind the medial malleolus, under the sustentaculum tali of the calcaneus, and along the sole to insert onto the base of the distal phalanx of the big toe. This insertion allows the flexor hallucis longus to bend the big toe and help point the foot. It provides the final push off when walking and running.</P>
+        <P>Common injuries can include tendinitis and tenosynovitis. It is known as "dancer's tendinitis" because ballet dancers who repeatedly rise onto their toes are prone to inflammation where the tendon passes behind the ankle.</P>
+
+        <h3>Flexor Digitorum Longus</h3>
+        <P>Origin: Posterior surface, Tibia</P>
+        <P>Insertion: Distal phalanges of toes 2-5</P>
+        <P>Function: Flexion of toes 2-5, plantar flexion of the foot</P>
+        <P>Innervation: Tibial nerve (S2-S3)</P>
+        <P>The flexor digitorum longus is a long, thin muscle that originates from the middle of the back of the tibia. The fibers then form a tendon that runs behind the medial malleolus and into the sole, where it divides into four tendons that insert onto the bases of the distal phalanges of the 2nd through 5th toes. This insertion allows the flexor digitorum longus to bend the toes and help point the foot. It also helps support the arches of the foot. The quadratus plantae attaches to its tendon in the sole.</P>
+        <P>Common injuries can include tendinitis and medial tibial stress syndrome. Overuse from running can strain its attachment on the tibia, contributing to shin splints. It may also be involved in tarsal tunnel syndrome.</P>
+
+        <h3>Tibialis Posterior</h3>
+        <P>Origin: Posterior surface, Tibia, Fibula, Interosseous membrane</P>
+        <P>Insertion: Navicular, Cuneiforms, Bases of metatarsals 2-4</P>
+        <P>Function: Plantar flexion and inversion of the foot, support medial arch</P>
+        <P>Innervation: Tibial nerve (L4-L5)</P>
+        <P>The tibialis posterior is the deepest muscle on the back of the leg and originates from the back surfaces of the tibia, fibula, and interosseous membrane. The fibers then form a tendon that runs behind the medial malleolus and spreads out under the foot, inserting onto the navicular tuberosity, the cuneiforms, and the bases of the middle metatarsals. This insertion allows the tibialis posterior to turn the sole of the foot inward and point it down. Most importantly, it is the main muscle that holds up the inner arch of the foot.</P>
+        <P>Common injuries can include tendon dysfunction, shin splints, and tendon tears. Posterior tibial tendon dysfunction is the most common cause of adult acquired flat foot, where the tendon weakens and the arch collapses. Overuse is also a common cause of shin splints.</P>
+
+        <h3>Popliteus</h3>
+        <P>Origin: Lateral condyle, Femur, Lateral meniscus</P>
+        <P>Insertion: Posterior surface, Tibia</P>
+        <P>Function: Unlock the knee, medial rotation of the leg</P>
+        <P>Innervation: Tibial nerve (L4-S1)</P>
+        <P>The popliteus is a thin, triangular muscle that originates from the lateral condyle of the femur and the lateral meniscus. The fibers then run inferomedially across the back of the knee and insert onto the back of the tibia above the soleal line. This insertion and fiber angle allow the popliteus to rotate the femur outward on the tibia, or the tibia inward, which unlocks the fully straightened knee so it can bend. It also pulls the lateral meniscus back to protect it during bending.</P>
+        <P>Common injuries can include tendinitis, strains, and tears with knee injuries. Running downhill can overload the popliteus and cause pain behind the outer knee. It is also often injured along with the ligaments in severe knee sprains.</P>
+
+        <h3>Tibialis Anterior</h3>
+        <P>Origin: Lateral condyle and Lateral surface, Tibia, Interosseous membrane</P>
+        <P>Insertion: Medial cuneiform, Base of 1st metatarsal</P>
+        <P>Function: Dorsiflexion and inversion of the foot</P>
+        <P>Innervation: Deep fibular nerve (L4-L5)</P>
+        <P>The tibialis anterior is a long, thick muscle that originates from the lateral condyle and upper two thirds of the lateral surface of the tibia and the interosseous membrane. The fibers then run inferiorly and form a tendon that crosses in front of the ankle and inserts onto the medial cuneiform and base of the 1st metatarsal. This insertion allows the tibialis anterior to lift the foot up and turn the sole inward. It keeps the toes from dragging when walking and controls how gently the foot lowers after the heel strikes the ground.</P>
+        <P>Common injuries can include shin splints, compartment syndrome, and foot drop. Overuse from running is a common cause of anterior shin splints. Damage to the deep or common fibular nerve can paralyze the tibialis anterior, causing foot drop where the toes drag.</P>
+
+        <h3>Extensor Hallucis Longus</h3>
+        <P>Origin: Middle anterior surface, Fibula, Interosseous membrane</P>
+        <P>Insertion: Distal phalanx, Big toe</P>
+        <P>Function: Extension of the big toe, dorsiflexion of the foot</P>
+        <P>Innervation: Deep fibular nerve (L5-S1)</P>
+        <P>The extensor hallucis longus is a thin muscle that originates from the middle of the front surface of the fibula and the interosseous membrane. The fibers then form a tendon that runs between the tibialis anterior and extensor digitorum longus, crosses the front of the ankle, and inserts onto the base of the distal phalanx of the big toe. This insertion allows the extensor hallucis longus to lift the big toe and help lift the foot. Its tendon can easily be seen on top of the foot when lifting the big toe.</P>
+        <P>Common injuries can include tendon lacerations and tendinitis. Because it lies just under the skin on top of the foot, it is easily cut by dropped objects like knives or glass. Tight shoes can also irritate the tendon.</P>
+
+        <h3>Extensor Digitorum Longus</h3>
+        <P>Origin: Lateral condyle, Tibia, Anterior surface, Fibula</P>
+        <P>Insertion: Middle and distal phalanges of toes 2-5</P>
+        <P>Function: Extension of toes 2-5, dorsiflexion of the foot</P>
+        <P>Innervation: Deep fibular nerve (L5-S1)</P>
+        <P>The extensor digitorum longus is a long, feather shaped muscle that originates from the lateral condyle of the tibia, the upper front surface of the fibula, and the interosseous membrane. The fibers then form a tendon that crosses the front of the ankle and divides into four tendons that insert onto the middle and distal phalanges of the 2nd through 5th toes. This insertion allows the extensor digitorum longus to lift the toes and help lift the foot. It lies on the outer side of the tibialis anterior.</P>
+        <P>Common injuries can include tendinitis, compartment syndrome, and nerve damage. Tight lacing of shoes can irritate the tendons on top of the foot. Damage to the deep fibular nerve can weaken the muscle along with the other front leg muscles.</P>
+
+        <h3>Fibularis Tertius</h3>
+        <P>Origin: Distal anterior surface, Fibula</P>
+        <P>Insertion: Base of 5th metatarsal</P>
+        <P>Function: Dorsiflexion and eversion of the foot</P>
+        <P>Innervation: Deep fibular nerve (L5-S1)</P>
+        <P>The fibularis tertius is a small muscle that originates from the lower third of the front surface of the fibula. The fibers then run inferiorly as part of the extensor digitorum longus and form a tendon that inserts onto the back of the base of the 5th metatarsal. This insertion allows the fibularis tertius to lift the foot and turn the sole outward. It is often considered part of the extensor digitorum longus and is missing in some people.</P>
+        <P>Common injuries can include tendinitis and ankle sprains. Rolling the ankle inward can stretch the fibularis tertius along with the outer ankle ligaments.</P>
+
+        <h3>Fibularis Longus</h3>
+        <P>Origin: Head and Upper lateral surface, Fibula</P>
+        <P>Insertion: Medial cuneiform, Base of 1st metatarsal</P>
+        <P>Function: Eversion and plantar flexion of the foot, support arches</P>
+        <P>Innervation: Superficial fibular nerve (L5-S2)</P>
+        <P>The fibularis longus is a long, superficial muscle that originates from the head and upper two thirds of the lateral surface of the fibula. The fibers then form a long tendon that runs behind the lateral malleolus, crosses under the sole of the foot, and inserts onto the medial cuneiform and base of the 1st metatarsal. This insertion and path allow the fibularis longus to turn the sole of the foot outward and help point it down. Because its tendon crosses under the foot, it also supports the arches like a sling.</P>
+        <P>Common injuries can include ankle sprains, tendinitis, and tendon tears. When the ankle rolls inward, the fibularis tendons are stretched and can tear or slip out of their groove behind the ankle. Common fibular nerve damage at the knee can also weaken it.</P>
+
+        <h3>Fibularis Brevis</h3>
+        <P>Origin: Lower lateral surface, Fibula</P>
+        <P>Insertion: Tuberosity of 5th metatarsal</P>
+        <P>Function: Eversion and plantar flexion of the foot</P>
+        <P>Innervation: Superficial fibular nerve (L5-S2)</P>
+        <P>The fibularis brevis is a short muscle that originates from the lower two thirds of the lateral surface of the fibula, underneath the fibularis longus. The fibers then form a tendon that runs behind the lateral malleolus and inserts onto the tuberosity at the base of the 5th metatarsal. This insertion allows the fibularis brevis to turn the sole of the foot outward and help point it down. It helps protect the ankle from rolling inward.</P>
+        <P>Common injuries can include tendon tears, avulsion fractures, and ankle sprains. A sudden ankle roll can cause the fibularis brevis to pull off a piece of the 5th metatarsal, known as a pseudo-Jones fracture. Its tendon can also split from rubbing against the fibula.</P>
+
         <h3>Gastrocnemius</h3>
-        <p><strong>Origin:</strong></p>
-        <p><strong>Insertion:</strong></p>
-        <p><strong>Function:</strong></p>
+        <P>Origin: Medial and Lateral condyles, Femur</P>
+        <P>Insertion: Calcaneus via Calcaneal tendon</P>
+        <P>Function: Plantar flexion of the foot, flexion of the leg</P>
+        <P>Innervation: Tibial nerve (S1-S2)</P>
+        <P>The gastrocnemius is a large, two headed muscle, with each head having its own origin. The medial head originates from just above the medial condyle of the femur, while the lateral head originates from the lateral condyle of the femur. The fibers then run inferiorly and join with the soleus to form the calcaneal (Achilles) tendon, which inserts onto the back of the calcaneus. This insertion allows the gastrocnemius to point the foot down, like when jumping or rising onto the toes, and to help bend the knee. It is the most superficial calf muscle and gives the calf its shape.</P>
+        <P>Common injuries can include calf strains, Achilles tendon ruptures, and cramps. A tear of the medial head is known as "tennis leg" and often happens when pushing off suddenly. The Achilles tendon can rupture during explosive movements, especially in middle aged athletes.</P>
+
+        <h3>Plantaris</h3>
+        <P>Origin: Lateral supracondylar line, Femur</P>
+        <P>Insertion: Calcaneus via Calcaneal tendon</P>
+        <P>Function: Weak plantar flexion of the foot and flexion of the leg</P>
+        <P>Innervation: Tibial nerve (S1-S2)</P>
+        <P>The plantaris is a small muscle with a very long, thin tendon that originates from the lateral supracondylar line of the femur, just above the lateral head of the gastrocnemius. The fibers then form a long tendon that runs inferomedially between the gastrocnemius and soleus and inserts onto the calcaneus alongside the Achilles tendon. This insertion allows the plantaris to weakly help point the foot and bend the knee. It is missing in about 10% of people.</P>
+        <P>Common injuries can include tendon ruptures. A rupture of the plantaris tendon causes a sudden sharp pain in the calf, sometimes described as being hit in the back of the leg. Because it is not needed, its tendon is often harvested as a graft for tendon repairs.</P>
+
+        <h3>Plantar Interossei</h3>
+        <P>Origin: Medial sides of 3rd-5th metatarsals</P>
+        <P>Insertion: Proximal phalanges of toes 3-5</P>
+        <P>Function: Adduction of toes 3-5, flexion of MTP joints</P>
+        <P>Innervation: Lateral plantar nerve (S2-S3)</P>
+        <P>The plantar interossei are three small muscles that each originate from the medial side of the 3rd, 4th, and 5th metatarsals. The fibers then run distally and insert onto the medial sides of the bases of the proximal phalanges of the same toes. This insertion allows the plantar interossei to pull the 3rd through 5th toes toward the 2nd toe. They also help bend the toes at the ball of the foot and keep the toes stable on the ground. They lie in the deepest layer of the sole.</P>
+        <P>Common injuries can include weakness and toe deformities. Weak intrinsic foot muscles, including the interossei, can contribute to claw toes and hammer toes, often from tight shoes or nerve conditions like diabetes.</P>
+
+        <h3>Flexor Digitorum Brevis</h3>
+        <P>Origin: Medial process of calcaneus, Plantar aponeurosis</P>
+        <P>Insertion: Middle phalanges of toes 2-5</P>
+        <P>Function: Flexion of toes 2-5</P>
+        <P>Innervation: Medial plantar nerve (S1-S3)</P>
+        <P>The flexor digitorum brevis is a thick muscle that originates from the medial process of the calcaneus and the plantar aponeurosis. The fibers then run distally through the middle of the sole and divide into four tendons that split before inserting onto the sides of the middle phalanges of the 2nd through 5th toes. This insertion allows the flexor digitorum brevis to bend the toes and help support the arch. It lies right above the plantar aponeurosis in the first layer of the sole.</P>
+        <P>Common injuries can include strains and plantar fasciitis related pain. Since it shares an origin with the plantar fascia, overuse from running or long periods of standing can cause heel and arch pain.</P>
+
+        <h3>Adductor Hallucis</h3>
+        <P>Origin: Bases of 2nd-4th metatarsals, Ligaments of toes 3-5</P>
+        <P>Insertion: Proximal phalanx, Big toe</P>
+        <P>Function: Adduction of the big toe, support transverse arch</P>
+        <P>Innervation: Lateral plantar nerve (S2-S3)</P>
+        <P>The adductor hallucis is a muscle with two heads, each with their own origin. The oblique head originates from the bases of the 2nd through 4th metatarsals, while the transverse head originates from the ligaments of the 3rd through 5th toe joints. The fibers then converge medially and insert onto the lateral side of the base of the proximal phalanx of the big toe. This insertion allows the adductor hallucis to pull the big toe toward the second toe and helps hold up the transverse arch across the ball of the foot.</P>
+        <P>Common injuries can include muscle imbalance leading to bunions. An overactive adductor hallucis can pull the big toe toward the other toes, contributing to hallux valgus, or bunions, especially when combined with narrow shoes.</P>
+
+        <h3>Abductor Digiti Minimi</h3>
+        <P>Origin: Calcaneal tuberosity, Plantar aponeurosis</P>
+        <P>Insertion: Proximal phalanx, Pinky toe</P>
+        <P>Function: Abduction and flexion of the pinky toe</P>
+        <P>Innervation: Lateral plantar nerve (S1-S3)</P>
+        <P>The abductor digiti minimi is a muscle that originates from the medial and lateral processes of the calcaneal tuberosity and the plantar aponeurosis. The fibers then run distally along the outer edge of the foot and insert onto the lateral side of the base of the proximal phalanx of the pinky toe. This insertion allows the abductor digiti minimi to move the pinky toe away from the other toes and help bend it. It forms the outer edge of the sole and supports the lateral arch.</P>
+        <P>Common injuries can include nerve entrapment and heel pain. Baxter's nerve, the branch of the lateral plantar nerve that supplies this muscle, can be compressed near the heel and is an often missed cause of chronic heel pain.</P>
+
+        <h3>Flexor Hallucis Brevis</h3>
+        <P>Origin: Cuboid, Lateral cuneiform</P>
+        <P>Insertion: Proximal phalanx, Big toe</P>
+        <P>Function: Flexion of the big toe</P>
+        <P>Innervation: Medial plantar nerve (S1-S2)</P>
+        <P>The flexor hallucis brevis is a short muscle that originates from the plantar surfaces of the cuboid and lateral cuneiform. The fibers then run distally and split into two heads that insert onto both sides of the base of the proximal phalanx of the big toe. This insertion allows the flexor hallucis brevis to bend the big toe at the ball of the foot. Each of its two tendons contains a small sesamoid bone under the head of the 1st metatarsal.</P>
+        <P>Common injuries can include sesamoiditis, turf toe, and strains. Sesamoiditis is inflammation of the small bones in its tendons, common in dancers and runners. Turf toe is a sprain of the big toe joint from forceful bending, often on artificial turf.</P>
+
+        <h3>Quadratus Plantae</h3>
+        <P>Origin: Medial and Lateral surfaces, Calcaneus</P>
+        <P>Insertion: Tendon of flexor digitorum longus</P>
+        <P>Function: Assist flexion of toes 2-5</P>
+        <P>Innervation: Lateral plantar nerve (S1-S3)</P>
+        <P>The quadratus plantae is a flat, square shaped muscle with two heads, each with their own origin. The medial head originates from the medial surface of the calcaneus, while the lateral head originates from the lateral border of the calcaneus. The fibers then run forward and insert onto the side of the flexor digitorum longus tendon in the sole. This insertion allows the quadratus plantae to straighten the pull of the flexor digitorum longus, which would otherwise pull the toes at an angle, helping it bend the toes evenly.</P>
+        <P>Common injuries can include strains and heel pain. Overuse and plantar fasciitis can irritate the quadratus plantae, adding to pain under the heel.</P>
+
+        <h3>Dorsal Interossei</h3>
+        <P>Origin: Sides of adjacent metatarsals</P>
+        <P>Insertion: Proximal phalanges of toes 2-4</P>
+        <P>Function: Abduction of toes 2-4, flexion of MTP joints</P>
+        <P>Innervation: Lateral plantar nerve (S2-S3)</P>
+        <P>The dorsal interossei of the foot are four muscles with two heads each that originate from the sides of the two metatarsals they lie between. The fibers then run distally and insert onto the bases of the proximal phalanges of the 2nd through 4th toes. This insertion allows the dorsal interossei to spread the toes away from the 2nd toe, unlike the hand where the middle finger is the center. They also help bend the toes at the ball of the foot.</P>
+        <P>Common injuries can include weakness, strains, and nerve irritation. Weakness of the interossei can contribute to toe deformities, and pain between the metatarsals is sometimes confused with a Morton's neuroma.</P>
+
+        <h3>Abductor Hallucis</h3>
+        <P>Origin: Medial process of calcaneal tuberosity, Flexor retinaculum, Plantar aponeurosis</P>
+        <P>Insertion: Proximal phalanx, Big toe</P>
+        <P>Function: Abduction and flexion of the big toe, support medial arch</P>
+        <P>Innervation: Medial plantar nerve (S1-S2)</P>
+        <P>The abductor hallucis is a muscle that originates from the medial process of the calcaneal tuberosity, the flexor retinaculum, and the plantar aponeurosis. The fibers then run forward along the inner edge of the foot and insert onto the medial side of the base of the proximal phalanx of the big toe. This insertion allows the abductor hallucis to move the big toe away from the second toe and help bend it. It forms the inner edge of the sole and helps support the medial arch.</P>
+        <P>Common injuries can include tarsal tunnel syndrome and bunions. The tibial nerve and its branches pass under the abductor hallucis, and a tight or enlarged muscle can compress them. Weakness of the abductor hallucis allows the big toe to drift inward, contributing to bunions.</P>
       </div>
 
 
@@ -702,7 +1522,7 @@
             </g>
           </g>
           <g id="_NI_Longus_Colli">
-            <g class = "muscle Neck Intrinsic" data-name = "Longus Cooli" data-blurb = "A part of the anterior prevertebral muscles, the longus colli causes neck flexion and rotation." data-href = "Neck">
+            <g class = "muscle Neck Intrinsic" data-name = "Longus Colli" data-blurb = "A part of the anterior prevertebral muscles, the longus colli causes neck flexion and rotation." data-href = "Neck">
               <path
                 d="M637.98,201.97c1.03-5.82,5.17-32.19-.68-49.64-.25-.75.3-1.54,1.05-1.54h1.92c.75,0,1.43.48,1.68,1.22,6.01,17.62,1.56,48.66.49,55.36-.06.36-.52.45-.72.15-.47-.71-1.37-1.61-3.08-2.26-.59-.23-.79-2.64-.68-3.29Z"
               />
@@ -894,7 +1714,7 @@
             </g>
           </g>
           <g id="_S_Latissimus_Dorsi">
-            <g class = "muscle Back Superficial" data-name = "Latissmus Dorsi" data-blurb = "Commonly called the 'lats', the latissimus dorsi causes adduction, extension, and internal rotation of the shoulder joint, as well as accessorizes respiration." data-href = "Superficial Back">
+            <g class = "muscle Back Superficial" data-name = "Latissimus Dorsi" data-blurb = "Commonly called the 'lats', the latissimus dorsi causes adduction, extension, and internal rotation of the shoulder joint, as well as accessorizes respiration." data-href = "Superficial Back">
               <path
                 d="M1289.77,477.18s42.39-121.43,87.64-38.9c0,0-3.4-23.5-13.88-49.88,0,0-5.41-13.87,4.06-35.85,0,0,22.19-31.18,19.03-68.71l18.96-35.35-4.62-3.65-27.49,44.25-83.7,6.58v181.5Z"
               />
@@ -1183,8 +2003,8 @@
               />
             </g>
           </g>
-          <g id="_NI_Transversus_Abdominus">
-            <g class = "muscle Abdomen Intrinsic" data-name = "Transversus Abdominus" data-blurb = "A part of the anterolateral abdominal wall, the transversus abdominus maintains abdominal tension." data-href = "Abdomen">
+          <g id="_NI_Transversus_Abdominis">
+            <g class = "muscle Abdomen Intrinsic" data-name = "Transversus Abdominis" data-blurb = "A part of the anterolateral abdominal wall, the transversus abdominis maintains abdominal tension." data-href = "Abdomen">
               <path
                 d="M629.05,303.36l2.37,6.03-2.39,180.93c0,.61-.62,1.03-1.19.81-2.62-1.02-9.96-3.32-25.23-4.53-.27-.02-.53-.11-.75-.26-3.93-2.74-36.16-29.33-44.45-62.01-.06-.22,0-.46.09-.68,1.26-3.23,11.26-30.69-.71-59.96-.22-.55.46-1.01.87-.59,3.55,3.64,11.01,10.54,17.68,11.97,0,0,12.43,1.96,23.38-22.23,0,0,11.89-39.63,30.32-49.48Z"
               />
@@ -1203,8 +2023,8 @@
               />
             </g>
           </g>
-          <g id="_S_Rectus_Abdominus">
-            <g class = "muscle Abdomen Superficial" data-name = "Rectus Abdominus" data-blurb = "Commonly called the 'abs', the rectus abdominus causes trunk flexion and exhalation." data-href = "Abdomen">
+          <g id="_S_Rectus_Abdominis">
+            <g class = "muscle Abdomen Superficial" data-name = "Rectus Abdominis" data-blurb = "Commonly called the 'abs', the rectus abdominis causes trunk flexion and exhalation." data-href = "Abdomen">
               <path
                 d="M636.97,491.4c42.68-21.02,37.08-84.64,37.08-84.64,3.91-10.77,1.36-31.04,1.36-31.04.8-16.78-.8-29.78-.8-29.78,7.69-33.97-4.01-51.47-4.01-51.47,0,0-4.05,1.57-11.69-2.02,0,0-9.18,12.47-25.02,13.67l1.78,184.46c0,.67.71,1.11,1.31.81Z"
               />
@@ -1670,7 +2490,7 @@
             </g>
           </g>
           <g id="_NI_Piriformis">
-            <g class = "muscle Glutes Intrinsic" data-name = "Piriformus" data-blurb = "A part of the gluteal muscles, the piriformis causes external rotation of the hip as well as abduction of the thigh." data-href = "Glutes">
+            <g class = "muscle Glutes Intrinsic" data-name = "Piriformis" data-blurb = "A part of the gluteal muscles, the piriformis causes external rotation of the hip as well as abduction of the thigh." data-href = "Glutes">
               <path
                 d="M1312.97,464.13c3.3,2.85,28.17,19.49,63.67,33.34,0,0-59.08-12.81-71.78-16.42-.58-.16-.72-.92-.24-1.28,2.07-1.57,6.03-5.73,7.74-15.41.05-.28.38-.41.59-.23Z"
               />
@@ -1679,8 +2499,8 @@
               />
             </g>
           </g>
-          <g id="_NI_Obturnator_Internus">
-            <g class = "muscle Glutes Intrinsic" data-name = "Obturnator Internus" data-blurb = "A part of both pelvic and gluteal muscles, the obturnator internus causes external rotation of the thigh." data-href = "Glutes">
+          <g id="_NI_Obturator_Internus">
+            <g class = "muscle Glutes Intrinsic" data-name = "Obturator Internus" data-blurb = "A part of both pelvic and gluteal muscles, the obturator internus causes external rotation of the thigh." data-href = "Glutes">
               <path
                 d="M1315.45,493.42l61.19,4.6s-56.61-3.86-56.5-.53c0,0,8.62,12.1-7.51,25.89-.99.85-2.17,1.48-3.44,1.74-1.44.3-3.31.25-5.2-1.04-1.51-1.03-2.54-2.6-3.12-4.33-.92-2.73-1.7-7.58.72-13.98,1.1-2.91,2.95-5.48,5.35-7.48,2.26-1.89,5.42-4.1,8.51-4.87Z"
               />
@@ -1699,8 +2519,8 @@
               />
             </g>
           </g>
-          <g id="_VI_Obturnator_Externus">
-            <g class = "muscle Glutes Intrinsic" data-name = "Obturnator Externus" data-blurb = "A part of both pelvic and gluteal muscles, the obturnator externus causes abduction and external rotation of the thigh." data-href = "Glutes">
+          <g id="_VI_Obturator_Externus">
+            <g class = "muscle Glutes Intrinsic" data-name = "Obturator Externus" data-blurb = "A part of both pelvic and gluteal muscles, the obturator externus causes abduction and external rotation of the thigh." data-href = "Glutes">
               <path
                 d="M688.98,495.99s-9.01,6.47-28.39,0c0,0-13.26,2.28-15.64,9.12,0,0-.68,6.17,8.62,6.73,0,0,23.67-1.15,34.45-12.14l.97-3.72Z"
               />
@@ -2009,7 +2829,7 @@
             </g>
           </g>
           <g id="_S_Fibularis_Tertius">
-            <g class = "muscle Calves Superficial" data-name = "Fibluaris Tertius" data-blurb = "A part of the calf extensors, the fibularis tertius causes dorsal felxion and everion of the foot." data-href = "Lower Leg">
+            <g class = "muscle Calves Superficial" data-name = "Fibularis Tertius" data-blurb = "A part of the calf extensors, the fibularis tertius causes dorsal felxion and everion of the foot." data-href = "Lower Leg">
               <path
                 d="M709.05,847.91l2.72-10.19s2.16,10.87-9.51,66.79c0,0,.58-31.03,6.79-56.6Z"
               />
@@ -2019,7 +2839,7 @@
             </g>
           </g>
           <g id="_S_Fibularis_Longus">
-            <g class = "muscle Calves Superficial" data-name = "Fibluaris Longus" data-blurb = "A part of the calf flexors, the fibularis longus causes plntarflexion and eversion of the foot." data-href = "Lower Leg">
+            <g class = "muscle Calves Superficial" data-name = "Fibularis Longus" data-blurb = "A part of the calf flexors, the fibularis longus causes plntarflexion and eversion of the foot." data-href = "Lower Leg">
               <path
                 d="M1370.82,901.46c-.67,3.81-1.87,7.5-3.54,10.99-3.83,7.99-8.08,20.61-8.08,20.61,3.29-9.88,6.58-28.34,7.91-36.25.31-1.87.58-3.75.72-5.64,1.27-17.53,10.18-32.85,11.97-35.77.05-.08.17-.03.14.06-1.04,3.46-6.53,22.15-7.43,34.4-.14,1.94-.34,3.87-.68,5.79l-1.02,5.81Z"
               />
@@ -2035,7 +2855,7 @@
             </g>
           </g>
           <g id="_S_Fibularis_Brevis">
-            <g class = "muscle Calves Superficial" data-name = "Fibluaris Brevis" data-blurb = "A part of the calf flexors, the fibularis brevis causes plantar flexion and eversion of the foot." data-href = "Lower Leg">
+            <g class = "muscle Calves Superficial" data-name = "Fibularis Brevis" data-blurb = "A part of the calf flexors, the fibularis brevis causes plantar flexion and eversion of the foot." data-href = "Lower Leg">
               <path
                 d="M711.77,837.72s12.19-2.92,14.48-15.42c0,0-16.1,64.93-17.02,73.22,0,0-2.47,18.5-2.76,24.62-.03.63-.72.98-1.25.65l-1.92-1.22-1.03-15.05s12.61-55.51,9.51-66.79Z"
               />
@@ -2051,7 +2871,7 @@
             </g>
           </g>
           <g id="_S_Gastrocnemius">
-            <g class = "muscle Calves Superficial" data-name = "Gactrocnemius" data-blurb = "What most people mean when they say 'calf', the gastrocnemius, or 'gastroc', causes plantar flexion of the foot and knee extension." data-href = "Lower Leg">
+            <g class = "muscle Calves Superficial" data-name = "Gastrocnemius" data-blurb = "What most people mean when they say 'calf', the gastrocnemius, or 'gastroc', causes plantar flexion of the foot and knee extension." data-href = "Lower Leg">
               <path
                 d="M1219.25,712.67s-4.16,13.55-14.97,33.37c0,0,.03,5.58-5.85,19.2,0,0-21.82,42.32,2.41,90.21,0,0,14.47,18.86,12.83,41.36,0,0,6.24,29.35,7.91,36.25,0,0,9.27,21.1,1.88,35.47,0,0-1.81,12.02,4.36,20.54,0,0,2.82,1.41,7.62-5.65,1.04-1.53,1.37-3.44.94-5.24-1.12-4.69-2.26-17.49,4.36-48.44,0,0,4.51-30.55,23.4-97.52,0,0,5-15.27-9.64-56.98,0,0-3.14-7.27-1.84-17.44,0,0-10.72-27.98-10.8-37.56,0,0-4.19,2.98-7.74,14.89-.15.52-.87.56-1.08.06-1.85-4.46-7.56-17.36-13.79-22.52Z"
               />
