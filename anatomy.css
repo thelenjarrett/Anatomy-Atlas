@@ -283,17 +283,24 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
     font-family: sans-serif;
   } */
   
+/* The row of colored dots and body-region names.
+   Centered across the width of the screen; if the screen is narrow,
+   the names wrap onto a second line instead of running off the edge. */
 .legend-item {
     display: flex;
     align-items: center;
-    gap: 8px;
+    justify-content: center;  /* center the row on the screen */
+    flex-wrap: wrap;          /* wrap to a new line on small screens */
+    column-gap: 40px;         /* space between each dot + name pair */
+    row-gap: 8px;
     margin-top: 10px;
   } 
   
+/* Dot colors for each body region (spacing between them is set by
+   column-gap in .legend-item above) */
 .dot.head{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -302,7 +309,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.neck{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -311,7 +317,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.upper-arm{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -320,7 +325,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.lower-arm{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -329,7 +333,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.chest{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -338,7 +341,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.abdomen{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -347,7 +349,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.back{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -356,7 +357,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.glutes{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -365,7 +365,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.upper-leg{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -374,7 +373,6 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   .dot.lower-leg{
     height: 15px;
     width: 15px;
-    margin-left: 40px;
     border-radius: 50%;
     display: inline-block;
     flex-shrink: 0;
@@ -525,4 +523,115 @@ body.mode-intrinsic .muscle.Intrinsic.Chest:hover {
   border: none;
   cursor: pointer;
   padding: 0 12px;
+}
+
+/* 
+   The "Anatomy Atlas" heading is now the way back to the home page.
+   These rules make the clickable title look like a normal heading
+   instead of a plain menu button.
+*/
+.title-button {
+    width: auto;              /* only as wide as the words, not the whole page */
+    font: inherit;            /* use the heading's large font size and weight */
+    text-align: center;       /* keep the title centered like before */
+    color: inherit;           /* keep the heading's normal text color */
+    padding: 0;               /* no extra space around the words */
+}
+
+/* When the mouse is over the title, keep the background clear and show an underline so it is clear it can be clicked. */
+.title-button:hover {
+    background: none;
+    text-decoration: underline;
+}
+
+/* 
+   Glossary button in the bottom-left corner.
+   Hovering over it (or tapping it on a phone/tablet) opens a pop-up
+   list of words with synonymous meanings.
+*/
+.glossary {
+  position: fixed;          /* stays in the same spot while scrolling */
+  bottom: 24px;             /* same distance from the edges as the AI button */
+  left: 24px;
+  width: 48px;
+  height: 48px;
+  z-index: 2500;            /* sits above the page, below the AI chat panel */
+}
+
+/* The round button, styled to match the AI button */
+.glossary-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #2196F3;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  text-align: center;
+  padding: 0;
+}
+
+/* Keep button blue on hover */
+.glossary-button:hover {
+  background: #1976D2;
+}
+
+/* The pop-up list is hidden until hovered or tapped. */
+.glossary-panel {
+  display: none;
+  position: absolute;
+  bottom: 48px;             /* sits on top of the button, so the
+                               mouse can move into it without it closing */
+  left: 0;
+  width: 340px;
+  max-height: 65vh;         /* never taller than about two-thirds of the screen */
+  overflow-y: auto;         /* scroll inside the box if the list is long */
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 12px 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+  font-size: 13px;
+}
+
+/* Show pop-up while the mouse is over the button or the pop-up,
+   or after the button has been tapped/clicked (focus-within). */
+.glossary:hover .glossary-panel,
+.glossary:focus-within .glossary-panel {
+  display: block;
+}
+
+.glossary-panel h4 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+
+/* Each term shown in bold */
+.glossary-panel dt {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* Each term shown with its synonymous meaning underneath */
+.glossary-panel dd {
+  margin: 2px 0 0 0;
+  color: #444;
+  line-height: 1.3;
+}
+
+/*
+   Add extra space on the left and right of the in-depth text so the corner buttons (AI and Terms) never cover it. */
+.section {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+/* Keep the whole page within the width of the screen. */
+main {
+  width: 100%;
+  min-width: 0;
+}
+
+.atlas-svg {
+  max-width: 100%;
 }
