@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   
-    // If user scrolls, hide tooltip so it doesn't "float" in a weird spot
+    // If user scrolls, hide tooltip so it doesn't "float" to an undesired spot
     window.addEventListener('scroll', hideTooltip, { passive: true });
 
     const chatSubmit = document.getElementById('chat-submit')
